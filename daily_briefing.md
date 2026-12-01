@@ -1,42 +1,42 @@
 # 📰 일일 브리핑
-*2026-11-30 12:20 KST*
+*2026-12-01 19:43 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [롯데손보 원더, ‘돌봄의신’과 제휴… 가족 간병인의 보험영업 지원](https://www.insnews.co.kr/news/articleView.html?idxno=94124)
-- [DB손해보험, 충주성심학교·희귀난치성질환연합회 초청 농구관람 행사 개최](https://www.insnews.co.kr/news/articleView.html?idxno=94122)
-- [KB손해보험, ‘개인용 드론보험’ 개정 출시… 가족 운전·경기 중 사고까지 보장](https://www.insnews.co.kr/news/articleView.html?idxno=94120)
-- [보험판매전문회사 도입 놓고 당국·GA 견해차… 책임 강화 해법은](https://www.insnews.co.kr/news/articleView.html?idxno=94088)
-- [보험금청구권신탁 수요 증가… “치매·간병까지 확대해야”](https://www.insnews.co.kr/news/articleView.html?idxno=94070)
+- [금융위, AI 투자 늘리고 금융권 활용 규제 손질](https://www.insnews.co.kr/news/articleView.html?idxno=94163)
+- [화재보험협회, 필리핀 조선산업 기술역량 강화 지원… 현지 기업 자립역량 제고](https://www.insnews.co.kr/news/articleView.html?idxno=94159)
+- [생명보험재단, 지역사회공헌 우수 기업·기관 30곳 특별상 시상](https://www.insnews.co.kr/news/articleView.html?idxno=94155)
+- [퍼미션 DB 전문기업 더열심히, 보험사·GA 대상 ‘맞춤형 고객 연결 서비스’ 도입](https://www.insnews.co.kr/news/articleView.html?idxno=94152)
+- [신한라이프, 고객 의견 반영해 보험 안내 개선… ‘고객컨설턴트 발표회’ 개최](https://www.insnews.co.kr/news/articleView.html?idxno=94145)
 
 ## 💰 국내 경제·금융
-- [반도체·로봇 선별 매수…초고수들, SK하이닉스·삼현 쓸어담아](https://www.hankyung.com/article/202611308363i)
-- [마이크론 이익 전망 -0.41%…"AI 밸류체인 첫 균열"](https://www.hankyung.com/article/202611308322i)
-- [코스닥 살아나나…바이오·로봇 ETF 수익률 싹쓸이 [종목+]](https://www.hankyung.com/article/2026113083926)
-- ['20조 증안펀드' 기대에 증권주 들썩…키움증권 11% 급등](https://www.hankyung.com/article/202611308386i)
-- [DL, 이해욱 회장 갑질 논란에 장 초반 6%대 '급락'](https://www.hankyung.com/article/2026113080606)
+- ['외국인 들어오는데 왜 이래'…코스피 '불변의 공식' 깨졌다](https://www.hankyung.com/article/2026120126691)
+- [양자컴 해킹 공포에 보안 칩 ICTK 급등](https://www.hankyung.com/article/2026120126671)
+- [스페이스X 깜짝 소식에 급등…하루 만에 24% 뛴 한국 기업](https://www.hankyung.com/article/2026120126621)
+- [[단독] 거래소, 코스닥 저PBR 종목 승강제 부실기업 포함 검토](https://www.hankyung.com/article/2026120126631)
+- [반도체·AI·우주…'한경 프리미엄9 투자스쿨' 오픈](https://www.hankyung.com/article/2026120127301)
 
 ## 📈 주식·시장
-- [“삼성전자·하이닉스 팔고 삼성전자우 담았다”…주식 초고수들 엇갈린 선택 [주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12221430)
-- [[MK시그널] EVI 인더스트리즈 매도신호 포착, 수익률 19.4% 달성](https://www.mk.co.kr/news/stock/12221423)
-- [블룸버그 “중국 증시 폭등락도 이 정도까진”…개미들 지쳐 떠난다는 코스피](https://www.mk.co.kr/news/world/12221411)
-- [“10달러로 100달러 주식에 투자”…美 주식 토큰, 80%는 ‘잘게 나누기’](https://www.mk.co.kr/news/economy/12221367)
-- [[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출](https://www.mk.co.kr/news/stock/12221342)
+- [“머스크가 전기가 ‘많이’ 급하다네요”…한 마디에 韓 전력주도 급등](https://www.mk.co.kr/news/stock/12223148)
+- [내년 최대위협 금리…기업 허리띠 조인다](https://www.mk.co.kr/news/stock/12223091)
+- [주가의 역습 … 상반기 발행 CB 75%, 손실 위기](https://www.mk.co.kr/news/stock/12223085)
+- [스페이스X發 훈풍, AI 전력·인프라주 숨통](https://www.mk.co.kr/news/stock/12223086)
+- ["하반기 급락장 탓 재무악화" 66% … 10곳중 3곳만 "주주환원 늘릴 것"](https://www.mk.co.kr/news/stock/12223073)
 
 ## 🌏 글로벌 경제·정세
-- ["공화당에서도 트럼프 비판 쏟아져"…칩 수출 통제권 이견](https://www.hankyung.com/article/2026113083797)
-- ["안경 쓴 친구 앞에선 말 안 해요"…미국인들 입 닫는 이유](https://www.hankyung.com/article/2026113080677)
-- [스포츠 베팅 규제 직면한 칼시…中企 소액보험 진출](https://www.hankyung.com/article/202611308058i)
-- [다카이치 지지율 41%로 뚝…일본인 45% "중일관계 개선해야"](https://www.hankyung.com/article/202611307888i)
-- [트럼프 "훌륭한 뉴스"…'좌파 총리 실각' 스페인 총선 반응](https://www.hankyung.com/article/2026113078037)
+- ["일본 가도 약 못 구한다"…비만약 성지 처방길 막혔다](https://www.hankyung.com/article/2026120121547)
+- [호주 고금리 타격…'공급 부족=집값 상승' 공식 깨졌다](https://www.hankyung.com/article/2026120127071)
+- [AI發 회사채 홍수에, 신용등급 체계 흔들](https://www.hankyung.com/article/2026120127081)
+- [중국서 사업하다 보복당할 수도…美 정부의 심상찮은 경고](https://www.hankyung.com/article/2026120127101)
+- [美中 정상 곧 만나는데 "중국과 비즈니스 했다가…" 경고 나선 미국 정부[워싱턴나우+]](https://www.hankyung.com/article/202612012525i)
 
 ## 🔥 팔로업 추천 (300회 이상)
-- 1,413회 [2026-11-29] 정년 연장 소식에 다들 기뻐하고 있을까?  사실 기업 현장에서는 셈법이 ...
-- 762회 [2026-11-29] 건강검진 결과지에 '정상' 도장을 받고 안심했던 60대 환자가 있었어. ...
-- 530회 [2026-11-29] 평생 건강검진 꼬박꼬박 챙기던 50대 가장, 영상 판독 하나에 운명이 바...
-- 520회 [2026-11-28] 회삿돈 4억 원을 개인적으로 빼돌리고 잠적한 대표가 결국 구속됐어.  1...
-- 340회 [2026-11-28] 평생 모은 집, 자식에게 증여하고 연락 끊긴 70대 어르신들.  🔑 ‘효...
+- 1,706회 [2026-11-29] 정년 연장 소식에 다들 기뻐하고 있을까?  사실 기업 현장에서는 셈법이 ...
+- 821회 [2026-11-29] 건강검진 결과지에 '정상' 도장을 받고 안심했던 60대 환자가 있었어. ...
+- 556회 [2026-11-29] 평생 건강검진 꼬박꼬박 챙기던 50대 가장, 영상 판독 하나에 운명이 바...
+- 491회 [2026-11-30] 내 차 살 때 세금 깎아주는 혜택, 아직도 남의 얘기라고 생각하지?  내...
+- 343회 [2026-11-28] 평생 모은 집, 자식에게 증여하고 연락 끊긴 70대 어르신들.  🔑 ‘효...
 
 ---
 *총 60개 기사 수집됨*
