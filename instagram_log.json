@@ -4066,7 +4066,7 @@
     "type": "card",
     "selected_title": "간병인보험 블로그 요약 카드",
     "date": "2026-11-18 09:13",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4199,7 +4199,7 @@
     "type": "card",
     "selected_title": "실업급여조건 블로그 요약 카드",
     "date": "2026-11-21 20:31",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4220,7 +4220,7 @@
     "type": "reels",
     "selected_title": "[홍보] 중임등기 셀프 도구 릴스",
     "date": "2026-11-22 02:57",
-    "reach": 149,
+    "reach": 151,
     "saved": 1,
     "likes": 0,
     "comments": 0
@@ -4230,7 +4230,7 @@
     "type": "reels",
     "selected_title": "“장판 상했으니 83만원 뺄게요”…전세금서 마음대로 공제해도 될까",
     "date": "2026-11-22 03:03",
-    "reach": 13,
+    "reach": 14,
     "saved": 0,
     "likes": 0,
     "comments": 0
@@ -4373,7 +4373,7 @@
     "type": "card",
     "selected_title": "출산전후휴가급여 블로그 요약 카드",
     "date": "2026-11-26 14:37",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4394,7 +4394,7 @@
     "type": "card",
     "selected_title": "실업급여소정급여일수 블로그 요약 카드",
     "date": "2026-11-27 09:18",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4414,126 +4414,206 @@
     "ig_post_id": "18122009734770277",
     "type": "card",
     "selected_title": "연금저축세액공제한도 블로그 요약 카드",
-    "date": "2026-11-29 00:37"
+    "date": "2026-11-29 00:37",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18085656119348266",
     "type": "reels",
     "selected_title": "연금저축 세액공제한도 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-11-29 00:40"
+    "date": "2026-11-29 00:40",
+    "reach": 28,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18418723399080620",
     "type": "card",
     "selected_title": "IRP중도인출 블로그 요약 카드",
-    "date": "2026-11-30 08:48"
+    "date": "2026-11-30 08:48",
+    "reach": 3,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18083499224399232",
     "type": "reels",
     "selected_title": "IRP 중도인출 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-11-30 08:52"
+    "date": "2026-11-30 08:52",
+    "reach": 41,
+    "saved": 1,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18096619079678869",
     "type": "reels",
     "selected_title": "'주가누르기 방지법' 통과 … 低PBR기업 상속세 크게 늘듯",
-    "date": "2026-11-30 21:05"
+    "date": "2026-11-30 21:05",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18125861590978805",
     "type": "reels",
     "selected_title": "교육계 총력전에도 막지 못한 '교부금 개편'…국회 본회의 자동 부의",
-    "date": "2026-12-01 09:09"
+    "date": "2026-12-01 09:09",
+    "reach": 5,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18081241163741963",
     "type": "reels",
     "selected_title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
-    "date": "2026-12-02 04:46"
+    "date": "2026-12-02 04:46",
+    "reach": 12,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18274518826306042",
     "type": "reels",
     "selected_title": "국가산단 등 국내 생산 시설에 대한 세액공제 대상에 '전기차' 포함 추진",
-    "date": "2026-12-02 18:07"
+    "date": "2026-12-02 18:07",
+    "reach": 33,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17960027331329038",
     "type": "card",
     "selected_title": "종신보험 활용법 소재",
-    "date": "2026-12-02 18:19"
+    "date": "2026-12-02 18:19",
+    "reach": 1,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18406492663200535",
     "type": "card",
     "selected_title": "증여세10년합산 블로그 요약 카드",
-    "date": "2026-12-02 21:04"
+    "date": "2026-12-02 21:04",
+    "reach": 3,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18017288768760970",
     "type": "reels",
     "selected_title": "증여세 10년 합산 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-02 21:07"
+    "date": "2026-12-02 21:07",
+    "reach": 5,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18121342724586441",
     "type": "card",
     "selected_title": "연금저축연금수령 블로그 요약 카드",
-    "date": "2026-12-02 21:24"
+    "date": "2026-12-02 21:24",
+    "reach": 3,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18113011168905140",
     "type": "reels",
     "selected_title": "연금저축 연금수령 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-02 21:26"
+    "date": "2026-12-02 21:26",
+    "reach": 21,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18126209318068876",
     "type": "card",
     "selected_title": "종부세물납 블로그 요약 카드",
-    "date": "2026-12-03 07:53"
+    "date": "2026-12-03 07:53",
+    "reach": 1,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18149864968583441",
     "type": "reels",
     "selected_title": "종부세 물납 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-03 08:02"
+    "date": "2026-12-03 08:02",
+    "reach": 3,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18027393350718216",
     "type": "reels",
     "selected_title": "국토부 내년 예산 69.4조 역대 최대…공적주택 22만가구 공급",
-    "date": "2026-12-03 09:54"
+    "date": "2026-12-03 09:54",
+    "reach": 8,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18051377687830748",
     "type": "reels",
     "selected_title": "‘삼성 자회사 반도체 기술 유출’ 가담 변호사 구속",
-    "date": "2026-12-03 22:35"
+    "date": "2026-12-03 22:35",
+    "reach": 110,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18155591476541522",
     "type": "reels",
     "selected_title": "연말정산 의료비 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-04 10:18"
+    "date": "2026-12-04 10:18",
+    "reach": 7,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "17916018870603513",
     "type": "reels",
     "selected_title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-    "date": "2026-12-04 12:29"
+    "date": "2026-12-04 12:29",
+    "reach": 14,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18174429949475257",
     "type": "reels",
     "selected_title": "3분기 증권사 순익 전분기 대비 60% 급감",
-    "date": "2026-12-05 04:48"
+    "date": "2026-12-05 04:48",
+    "reach": 6,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   }
 ]
