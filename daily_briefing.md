@@ -1,42 +1,42 @@
 # 📰 일일 브리핑
-*2026-12-07 12:20 KST*
+*2026-12-08 16:36 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [화재보험협회, 경북 4개 전통시장서 ‘화재예방 교육’ 펼쳐](https://www.insnews.co.kr/news/articleView.html?idxno=94257)
-- [무보, 방산 중소기업에 해외 시설 자금 900만 달러 지원](https://www.insnews.co.kr/news/articleView.html?idxno=94254)
-- [한화금융, 2년 연속 ‘아부다비 파이낸스 위크’ 참가… 중동 금융시장 협력 확대](https://www.insnews.co.kr/news/articleView.html?idxno=94251)
-- [실손의료보험 30년, 의료비 증가·과잉진료에 지속가능성 과제](https://www.insnews.co.kr/news/articleView.html?idxno=94223)
-- [[금융이슈 Summary] 기본자본비율 규제 앞둔 보험사 ‘무상감자’ 결정](https://www.insnews.co.kr/news/articleView.html?idxno=94214)
+- [보험사 경영공시 개선… 위험관리 정보 공개 확대](https://www.insnews.co.kr/news/articleView.html?idxno=94276)
+- [교보라플, 보험약관 이해도 평가 1위 달성](https://www.insnews.co.kr/news/articleView.html?idxno=94277)
+- [한화생명, 보험설계사 위한 ‘FP AI 비서’ 출시… 상담부터 계약관리까지 지원](https://www.insnews.co.kr/news/articleView.html?idxno=94273)
+- [우리은행, ‘통합 AI 거버넌스’ 가동… 위험평가부터 운영 점검까지 한 곳에서](https://www.insnews.co.kr/news/articleView.html?idxno=94270)
+- [동양생명 ‘우리WON하는다시온암보험’, 배타적사용권 9개월 획득](https://www.insnews.co.kr/news/articleView.html?idxno=94269)
 
 ## 💰 국내 경제·금융
-- [[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락](https://www.hankyung.com/article/202612073739i)
-- [초고수들, 하루 만에 삼전닉스 매도…가장 많이 사들인 종목은?](https://www.hankyung.com/article/202612073643i)
-- [유가·환율 '쌍끌이 하락'…하락장 일제히 급등한 '○○○'](https://www.hankyung.com/article/202612073577i)
-- [[개장 시황] 코스피 상승 출발 후 1%대 하락 전환…"보안주 상한가, 진에어 급등"](https://www.hankyung.com/article/202612073290i)
-- [코스피 5340선 찍고 상승분 반납…외국인 매도에 보합권 후퇴](https://www.hankyung.com/article/2026120733696)
+- [주가 하락보다 무서운 세금…합병 무산에 한숨 돌린 서학개미](https://www.hankyung.com/article/202612086843i)
+- ["만스피는커녕 8000도 못 간다니"…내년 코스피 전망에 '술렁'](https://www.hankyung.com/article/2026120867436)
+- [[오후시황] 기관 순매수에 코스피 5300선 탈환...코스닥은 로봇·SW株 질주](https://www.hankyung.com/article/202612086669i)
+- ["반도체 고점" vs "지금 담아라"…운명의 9일이 온다](https://www.hankyung.com/article/202612086671i)
+- [코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세](https://www.hankyung.com/article/2026120863436)
 
 ## 📈 주식·시장
-- [1월 우선주 중심 자사주 매입 발표 기대에...삼성전자 팔고 우선주 담은 초고수 [주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12227636)
-- [“미장에서 짭짤했는데, 세금 안내도 돼?”…서학개미 절세 꿀팁 살펴보니](https://www.mk.co.kr/news/stock/12227592)
-- [[MK시그널] 에너지 인프라 기업 셈프라 에너지, 매수신호 발생](https://www.mk.co.kr/news/stock/12227506)
-- [[MK시그널] GS, 정유 호실적과 AI 데이터센터 인프라 경쟁력 등에 주가 상승세... MK시그널 추천 후 상승률 23.85% 기록](https://www.mk.co.kr/news/stock/12227483)
-- [핑거, 소상공인·소기업용 자금관리 ‘핑거빅’ 출시…계좌·세금계산서 한눈에](https://www.mk.co.kr/news/stock/12227480)
+- [[인기검색TOP5] HD현대, SKAI, 에스엔시스, 롯데지주, LG에너지솔루션](https://www.mk.co.kr/news/stock/12228957)
+- [카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려](https://www.mk.co.kr/news/it/12228910)
+- [[속보] 코스피, 반등 성공해 2% 오른 5328…코스닥도 3%대↑](https://www.mk.co.kr/news/stock/12228905)
+- [목표가 반토막에도 삼성전자 담은 초고수 [주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12228895)
+- [“코스피 연말까지 4.2% 더 오른다”…한양증권 이벤트 참여자들의 전망](https://www.mk.co.kr/news/stock/12228758)
 
 ## 🌏 글로벌 경제·정세
-- [엔화 "달러당 164엔까지 떨어질수도"…美·日 금리 인상이 변수](https://www.hankyung.com/article/202612072995i)
-- [[포토] 황금삽 든 트럼프·TSMC 회장](https://www.hankyung.com/article/2026120623861)
-- [젠슨 황 복귀에도 1320조 넘게 증발…엔비디아 덮친 '겹악재'](https://www.hankyung.com/article/2026120623901)
-- [실적보고서 제출 기한 넘긴 엔비디아…"젠슨황과 회계 불일치 우려"](https://www.hankyung.com/article/2026120622557)
-- [美中 갈등 사이에 낀 韓 반도체…솔리다임 美 투자 차질 빚어진 까닭 [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612062258i)
+- ['세금 10조 넘게 아낄 수도'…젠슨 황의 놀라운 '절세 기술'](https://www.hankyung.com/article/2026120866797)
+- [삽질하던 트럼프 "이건 내가 갖겠다"…탐낸 물건 뭐길래](https://www.hankyung.com/article/2026120864337)
+- [[속보] 트럼프 "정부 셧다운하면 우크라·일본·한국에 줄돈 없다"](https://www.hankyung.com/article/2026120859297)
+- [AI 해킹에 日 올해 최대 IPO 무산…기업 자금 조달에도 불똥](https://www.hankyung.com/article/202612085429i)
+- ["큰돈 벌 수 있다면서요?"…일본 여성들 택한 방법이](https://www.hankyung.com/article/2026120854307)
 
 ## 🔥 팔로업 추천 (300회 이상)
-- 6,645회 [2026-12-05] 내 자식이 남긴 보험금, 당연히 부모 몫이라 생각하지.  ⚠️ 법원은 '...
-- 6,088회 [2026-12-06] 어떤 연예인 건물주가 20년 전 산 빌딩이 450억 원이 됐어.  🔑 2...
-- 679회 [2026-12-05] 아들이 극단적 선택 전 남긴 말 한마디에, 보험사가 보험금 지급을 전면 ...
-- 397회 [2026-12-06] 조합원 분담금 통지서 받고 뒷목 잡는 게 남의 일 같지?  1. 시공사 ...
-- 380회 [2026-12-06] 열심히 벌어도 통장이 비는 이유, 세금과 이자가 너무 무거워졌어.  1....
+- 9,976회 [2026-12-06] 어떤 연예인 건물주가 20년 전 산 빌딩이 450억 원이 됐어.  🔑 2...
+- 6,655회 [2026-12-05] 내 자식이 남긴 보험금, 당연히 부모 몫이라 생각하지.  ⚠️ 법원은 '...
+- 1,446회 [2026-12-07] 감사 보수 낮아진다고 좋아할 일, 절대 아냐.  1. 회계법인 매출은 역...
+- 681회 [2026-12-05] 아들이 극단적 선택 전 남긴 말 한마디에, 보험사가 보험금 지급을 전면 ...
+- 413회 [2026-12-06] 조합원 분담금 통지서 받고 뒷목 잡는 게 남의 일 같지?  1. 시공사 ...
 
 ---
 *총 60개 기사 수집됨*
