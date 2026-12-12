@@ -4281,7 +4281,7 @@
     "type": "card",
     "selected_title": "소상공인정책자금 블로그 요약 카드",
     "date": "2026-11-23 09:22",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4353,7 +4353,7 @@
     "type": "card",
     "selected_title": "종신보험 활용법 소재",
     "date": "2026-11-25 06:28",
-    "reach": 1,
+    "reach": 2,
     "saved": 0,
     "likes": 0,
     "comments": 0
@@ -4373,7 +4373,7 @@
     "type": "card",
     "selected_title": "출산전후휴가급여 블로그 요약 카드",
     "date": "2026-11-26 14:37",
-    "reach": 2,
+    "reach": 3,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4394,7 +4394,7 @@
     "type": "card",
     "selected_title": "실업급여소정급여일수 블로그 요약 카드",
     "date": "2026-11-27 09:18",
-    "reach": 2,
+    "reach": 3,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4415,7 +4415,7 @@
     "type": "card",
     "selected_title": "연금저축세액공제한도 블로그 요약 카드",
     "date": "2026-11-29 00:37",
-    "reach": 2,
+    "reach": 3,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4436,7 +4436,7 @@
     "type": "card",
     "selected_title": "IRP중도인출 블로그 요약 카드",
     "date": "2026-11-30 08:48",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4497,7 +4497,7 @@
     "type": "card",
     "selected_title": "종신보험 활용법 소재",
     "date": "2026-12-02 18:19",
-    "reach": 1,
+    "reach": 3,
     "saved": 0,
     "likes": 0,
     "comments": 0
@@ -4507,7 +4507,7 @@
     "type": "card",
     "selected_title": "증여세10년합산 블로그 요약 카드",
     "date": "2026-12-02 21:04",
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4518,7 +4518,7 @@
     "selected_title": "증여세 10년 합산 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
     "date": "2026-12-02 21:07",
-    "reach": 5,
+    "reach": 6,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4549,7 +4549,7 @@
     "type": "card",
     "selected_title": "종부세물납 블로그 요약 카드",
     "date": "2026-12-03 07:53",
-    "reach": 1,
+    "reach": 3,
     "saved": 0,
     "likes": 0,
     "comments": 1
@@ -4601,7 +4601,7 @@
     "type": "reels",
     "selected_title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
     "date": "2026-12-04 12:29",
-    "reach": 14,
+    "reach": 15,
     "saved": 0,
     "likes": 0,
     "comments": 0
@@ -4611,7 +4611,7 @@
     "type": "reels",
     "selected_title": "3분기 증권사 순익 전분기 대비 60% 급감",
     "date": "2026-12-05 04:48",
-    "reach": 6,
+    "reach": 9,
     "saved": 0,
     "likes": 0,
     "comments": 0
@@ -4620,174 +4620,286 @@
     "ig_post_id": "18060831026807064",
     "type": "card",
     "selected_title": "연말정산월세 블로그 요약 카드",
-    "date": "2026-12-05 18:30"
+    "date": "2026-12-05 18:30",
+    "reach": 3,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18231909745330319",
     "type": "reels",
     "selected_title": "연말정산 월세 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-05 18:34"
+    "date": "2026-12-05 18:34",
+    "reach": 40,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18136726114687191",
     "type": "reels",
     "selected_title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일",
-    "date": "2026-12-05 20:02"
+    "date": "2026-12-05 20:02",
+    "reach": 10,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18102395765414018",
     "type": "reels",
     "selected_title": "[홍보] 중임등기 셀프 도구 릴스",
-    "date": "2026-12-06 04:13"
+    "date": "2026-12-06 04:13",
+    "reach": 1,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18087732629720638",
     "type": "reels",
     "selected_title": "8만3000건 쌓인 아파트 매물…보유세 확정되면 싹 사라진다?",
-    "date": "2026-12-06 04:22"
+    "date": "2026-12-06 04:22",
+    "reach": 37,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18143839744714415",
     "type": "reels",
     "selected_title": "AI 활용 기업 44%, AI 확산으로 청년·신입 채용 축소 전망",
-    "date": "2026-12-06 19:44"
+    "date": "2026-12-06 19:44",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18111691658209703",
     "type": "reels",
     "selected_title": "AI 활용 기업 44%, AI 확산으로 청년·신입 채용 축소 전망",
-    "date": "2026-12-07 04:23"
+    "date": "2026-12-07 04:23",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17991242565093738",
     "type": "card",
     "selected_title": "연말정산의료비 블로그 요약 카드",
-    "date": "2026-12-07 09:27"
+    "date": "2026-12-07 09:27",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18083034410754091",
     "type": "card",
     "selected_title": "연말정산부양가족 블로그 요약 카드",
-    "date": "2026-12-07 10:20"
+    "date": "2026-12-07 10:20",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "17970133457984581",
     "type": "reels",
     "selected_title": "연말정산 부양가족 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-07 10:23"
+    "date": "2026-12-07 10:23",
+    "reach": 101,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "17899018575426648",
     "type": "reels",
     "selected_title": "공개 사과에도 한준호 의혹 ‘우수수’…청문회 앞두고 논란 지속",
-    "date": "2026-12-07 20:57"
+    "date": "2026-12-07 20:57",
+    "reach": 14,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17915512971574261",
     "type": "reels",
     "selected_title": "고용보험 가입조건 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-08 00:47"
+    "date": "2026-12-08 00:47",
+    "reach": 20,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "17963489391266243",
     "type": "reels",
     "selected_title": "외국인, 삼전닉스 이틀 새 1.5조 팔았다",
-    "date": "2026-12-08 09:35"
+    "date": "2026-12-08 09:35",
+    "reach": 5,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17985059367131747",
     "type": "card",
     "selected_title": "고용보험가입조건 블로그 요약 카드",
-    "date": "2026-12-08 09:44"
+    "date": "2026-12-08 09:44",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18129658264910655",
     "type": "reels",
     "selected_title": "실거주 중심 세제개편에…“5년간 세수 11조 7427억원 늘어”",
-    "date": "2026-12-08 22:37"
+    "date": "2026-12-08 22:37",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17918381646281144",
     "type": "reels",
     "selected_title": "실거주 중심 세제개편에…“5년간 세수 11조7427억원 늘어”",
-    "date": "2026-12-09 07:28"
+    "date": "2026-12-09 07:28",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18029972393942137",
     "type": "card",
     "selected_title": "종신보험 활용법 소재",
-    "date": "2026-12-09 07:33"
+    "date": "2026-12-09 07:33",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18141859372643666",
     "type": "card",
     "selected_title": "달러연금비과세 블로그 요약 카드",
-    "date": "2026-12-09 10:24"
+    "date": "2026-12-09 10:24",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18659137174046788",
     "type": "reels",
     "selected_title": "달러연금 비과세 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-09 10:26"
+    "date": "2026-12-09 10:26",
+    "reach": 5,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18138742432678822",
     "type": "reels",
     "selected_title": "“앨리스 황, 아름다운 사장님” 아부떨던 中기업인…AI서버 밀수 혐의",
-    "date": "2026-12-10 00:17"
+    "date": "2026-12-10 00:17",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "17915143635666522",
     "type": "reels",
     "selected_title": "카드·캐피탈사 잘못에도 고객이 책임?…공정위 시정 요청",
-    "date": "2026-12-10 10:34"
+    "date": "2026-12-10 10:34",
+    "reach": 4,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18127843613516788",
     "type": "card",
     "selected_title": "달러연금생활자금 블로그 요약 카드",
-    "date": "2026-12-10 11:59"
+    "date": "2026-12-10 11:59",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18652214872055939",
     "type": "reels",
     "selected_title": "달러연금보험 생활자금 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-10 12:02"
+    "date": "2026-12-10 12:02",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18108116240359810",
     "type": "card",
     "selected_title": "퇴직연금수령방법 블로그 요약 카드",
-    "date": "2026-12-11 12:11"
+    "date": "2026-12-11 12:11",
+    "reach": 2,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18121052987039351",
     "type": "reels",
     "selected_title": "퇴직연금 수령방법 블로그 유도 릴스(애니메이션)",
     "engine": "kb_anim",
-    "date": "2026-12-11 12:13"
+    "date": "2026-12-11 12:13",
+    "reach": 41,
+    "saved": 0,
+    "likes": 0,
+    "comments": 1
   },
   {
     "ig_post_id": "18223955407347492",
     "type": "reels",
     "selected_title": "앨리스 황의 ‘메가스피드’, 中에 장비 반출한 기업인과의 관계 부인했지만… 美 검찰, 거래 기록 확인",
-    "date": "2026-12-11 13:30"
+    "date": "2026-12-11 13:30",
+    "reach": 19,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18498305869104650",
     "type": "reels",
     "selected_title": "“내달부터 국민연금 또 오른다”…월 300만원 벌면 얼마 더 내는지 보니",
-    "date": "2026-12-12 03:34"
+    "date": "2026-12-12 03:34",
+    "reach": 33,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   },
   {
     "ig_post_id": "18102006893440157",
     "type": "reels",
     "selected_title": "“최초 국산화 개발 성공 반도체 기술 유출”…대형로펌 前 대표 구속기소",
-    "date": "2026-12-12 13:20"
+    "date": "2026-12-12 13:20",
+    "reach": 35,
+    "saved": 0,
+    "likes": 0,
+    "comments": 0
   }
 ]
