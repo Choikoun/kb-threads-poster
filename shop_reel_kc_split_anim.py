@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RP22C3111EG 릴스 분할비교형(2026-11-21): shop_make.py 가 spec.json 으로 생성.
+"""삼성 김치냉장고 가격 릴스 분할비교형(2026-12-14): shop_make.py 가 spec.json 으로 생성.
 SHOP_VOICE / SHOP_OUT / SHOP_PREVIEW"""
 import os, sys
 sys.stdout.reconfigure(encoding='utf-8')
@@ -7,13 +7,12 @@ os.environ.setdefault('SHOP_TEMPO', '1.5')   # 장면 3초 안팎(참고 영상 
 import shop_anim as A
 from shop_anim import *
 
-IMG = 'blog_images/shop_2026-11-21_삼성김치플러스RP22C3111EG'
+IMG = 'blog_images/shop_2026-12-14_삼성김치냉장고RK70F58M1ZG'
 OUT = os.environ.get('SHOP_OUT') or f'{IMG}/reel_kc_split.mp4'
-BG = '01_RP22C3111EG_대표이미지.jpg'
+BG = '01_RK70F58M1ZG_대표이미지.jpg'
 SCENES = [
-    {'kind': 'split', 'title': '삼성 김치냉장고 RP22C3111EG', 'head': '다나와 최저가와 쿠팡 표기', 'note': '다나와·쿠팡 검색 목록 · 2026-11-21 조회', 'L': {'name': '다나와 최저', 'price': '802,050원', 'sub': '258개 쇼핑몰', 'win': True}, 'R': {'name': '쿠팡 최저 표기', 'price': '839,000원', 'sub': '36,950원 높음', 'bad': True}, 'say': '삼성 RP22C3111EG는 다나와 최저가 802,050원, 쿠팡 목록 최저는 839,000원으로 표기됐어요.'},
-    {'kind': 'split', 'title': '쿠팡 같은 모델명', 'head': '상품마다 가격 차이', 'note': '쿠팡 검색 목록 · 배송과 구성은 달라요', 'L': {'name': '쿠팡 최저', 'price': '839,000원', 'sub': 'RP22C3111EG', 'win': True}, 'R': {'name': '쿠팡 최고', 'price': '970,000원', 'sub': '13만 원 차이', 'bad': True}, 'say': '같은 모델명인데 쿠팡 상품에 따라 13만 원 넘게 차이 나요.'},
-    {'kind': 'big', 'title': '결제 전 확인', 'head': '모델명 구성 설치 조건', 'note': '김치통 8개 구성도 확인하세요', 'lines': ['모델명 RP22C3111EG', '김치통 구성', '배송 설치 폐가전 수거'], 'say': '모델명과 구성, 설치 조건을 먼저 확인하세요.'},
+    {'kind': 'split', 'title': '삼성 김치플러스 RQ33DG71J2ET', 'head': '쿠팡이 181,000원 낮아요', 'note': '삼성닷컴·쿠팡 · 2026-12-14 조회', 'L': {'name': '쿠팡 표기', 'price': '1,269,000원', 'sub': '모델명 일치', 'win': True}, 'R': {'name': '공식몰 혜택가', 'price': '1,450,000원', 'sub': '카드 할인 전', 'bad': True}, 'say': '삼성 김치플러스 삼도어 알큐삼삼디지칠일제이이티는 쿠팡 표기가 공식몰 혜택가보다 십팔만 천 원 낮았어요.'},
+    {'kind': 'big', 'title': 'RQ33DG71J2ET 공식몰', 'head': '1,348,500원', 'note': '최대혜택가 · 삼성카드 7% 포함', 'lines': ['기준가 1,790,000원', '구독 월 29,700원', '리뷰 95건 · 평점 4.9'], 'say': '삼성카드 칠 퍼센트 할인까지 더한 공식몰 최대혜택가는 백삼십사만 팔천오백 원이었고, 쿠팡은 그보다도 칠만 구천오백 원 낮았어요.'},
     {'kind': 'cta', 'title': '쿠팡 링크는 설명란에', 'head': '설명란과 댓글 링크', 'note': '직접 써본 후기 아님 · 쿠팡 파트너스 수수료', 'say': '쿠팡 링크는 설명란과 댓글에 있어요. 옵션과 가격은 페이지에서 확인하세요.'},
 ]
 _bg = {}
