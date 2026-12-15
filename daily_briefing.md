@@ -1,39 +1,40 @@
 # 📰 일일 브리핑
-*2026-12-14 18:57 KST*
+*2026-12-16 00:59 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [보험업계 ‘소비자중심경영’ 인증… 한화손보 10회 연속 선정](https://www.insnews.co.kr/news/articleView.html?idxno=94404)
-- [국민 누구나 전화·카톡으로 공공서비스 신청까지… ‘모두의 AI’ 15일 출시](https://www.insnews.co.kr/news/articleView.html?idxno=94397)
-- [보험GA협회, ‘사람 살리는 금융’ 캠페인 동참](https://www.insnews.co.kr/news/articleView.html?idxno=94396)
-- [보험 상품설명서, 내년 4월 개편… 핵심정보 첫 장에 모은다](https://www.insnews.co.kr/news/articleView.html?idxno=94394)
-- [DB손해보험, 따뜻한 마음 나누는 ‘프로미 우체통’ 캠페인 펼쳐](https://www.insnews.co.kr/news/articleView.html?idxno=94389)
+- [복합위험 커지는 산업환경… 소방·방재·보험 위험관리 협력](https://www.insnews.co.kr/news/articleView.html?idxno=94435)
+- [금감원, 통합연금포털 개편… 연금 비교·조회 편의 높인다](https://www.insnews.co.kr/news/articleView.html?idxno=94433)
+- [카카오페이손보 건강보험, 개정 후 가입자 178% 증가](https://www.insnews.co.kr/news/articleView.html?idxno=94418)
+- [금감원, 보험사기 특별 신고 성과… 155건 제보 접수](https://www.insnews.co.kr/news/articleView.html?idxno=94413)
+- [에이플러스에셋, AI 활용 ‘업무 도구 개발’ 교육 실시](https://www.insnews.co.kr/news/articleView.html?idxno=94415)
 
 ## 💰 국내 경제·금융
-- [ETF '대규모 물갈이' 예고 [한경 프리미엄9 TODAY]](https://www.hankyung.com/article/2026121493591)
-- [AI보안위협에 한 달새 2배 오른 보안주…신기루일까 신대륙일까](https://www.hankyung.com/article/202612148609i)
-- [금리 오르는데 주가 빠지는 은행주…"수익성 개선 지연" VS "주주환원율 8%, 저평가 과도"](https://www.hankyung.com/article/202612148994i)
-- [국제유가 급락세에…한전 주가 6.79% 상승](https://www.hankyung.com/article/202612148895i)
-- ["코스피 V자 반등 어렵다"…의외의 복병 알고보니](https://www.hankyung.com/article/202612148887i)
+- [AP시스템, 삼성 반도체 협력사 1300억에 인수](https://www.hankyung.com/article/2026121519181)
+- [은퇴 임박한 미국인들, 증시 부진에 '노심초사'](https://www.hankyung.com/article/2026121518881)
+- [필름으로 AI해킹 대비…코닥 주가 다시 달리나](https://www.hankyung.com/article/2026121518871)
+- ["반도체주 조정, 좋은 진입 기회…변동성은 계속"](https://www.hankyung.com/article/2026121518891)
+- [외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'](https://www.hankyung.com/article/2026121519271)
 
 ## 📈 주식·시장
-- [[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익](https://www.mk.co.kr/news/stock/12233945)
-- [ETF 담보대출 1년새 3배 늘어](https://www.mk.co.kr/news/stock/12233941)
-- [유가 뚝, 정유 주가도 뚝 … 항공·석화는 치솟아](https://www.mk.co.kr/news/stock/12233940)
-- [스틱, 알짜 싸이버로지텍 IPO 대신 장기투자](https://www.mk.co.kr/news/stock/12233937)
-- [경제 혼란에 시총 급락 … 국내 사모펀드, 인니 KB뱅크 투자 철회](https://www.mk.co.kr/news/stock/12233878)
+- [작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증](https://www.mk.co.kr/news/it/12235043)
+- [주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝](https://www.mk.co.kr/news/stock/12234982)
+- [시총 100대 기업 75%, 한달새 목표주가 뚝](https://www.mk.co.kr/news/stock/12234918)
+- [BTS 투어 매출 5.8억달러 1위, 비욘세도 제쳐](https://www.mk.co.kr/news/stock/12234919)
+- [외국인 8거래일째 '매도 폭탄' … 코스피, 5000 내줬다 겨우 지켜](https://www.mk.co.kr/news/stock/12234917)
 
 ## 🌏 글로벌 경제·정세
-- [트럼프, 차기 유엔대사로 딸 이방카 지목, 이방카는 에둘러 '거절'](https://www.hankyung.com/article/2026121494117)
-- [美 USTR 대표 "바이든, 韓 반도체 기업의 中 내 증설 방치"](https://www.hankyung.com/article/202612148556i)
-- [[속보] 시진핑 "중국·EU, 대화·협상 통해 무역마찰 상생 해법 찾아야"](https://www.hankyung.com/article/2026121480467)
-- [[속보] 시진핑 "중국, 문제 안기는 국가 아닌 문제 해결 동반자"](https://www.hankyung.com/article/2026121480427)
-- [AI 사용량 80% 장악한 개방형 모델…中 저가 공세에 오픈AI·앤스로픽 위기](https://www.hankyung.com/article/202612147471i)
+- [한층 과감해진 시진핑, 힘 빠진 트럼프…中 과잉생산·환율조작 지적 못할 듯 [워싱턴나우+]](https://www.hankyung.com/article/202612151748i)
+- [트럼프 바로 옆자리서 관세정책 때린 시진핑](https://www.hankyung.com/article/2026121518961)
+- [트럼프·시진핑 5번 만났는데…美 "포괄적 무역합의 어렵다" [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612151504i)
+- [미중정상 1년새 4번 만났는데…"무역합의 어렵다" 토로 [워싱턴나우+]](https://www.hankyung.com/article/202612159868i)
+- [[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장](https://www.hankyung.com/article/202612151390i)
 
 ## 🔥 팔로업 추천 (300회 이상)
-- 557회 [2026-12-13] 이번 주 제일 많이 본 글이야.  어떤 연예인 건물주가 20년 전 산 빌...
-- 300회 [2026-12-13] 2024년, 정년 60세가 턱밑까지 차오르며 소득 절벽이 시작됐어.  2...
+- 688회 [2026-12-13] 이번 주 제일 많이 본 글이야.  어떤 연예인 건물주가 20년 전 산 빌...
+- 481회 [2026-12-13] 2024년, 정년 60세가 턱밑까지 차오르며 소득 절벽이 시작됐어.  2...
+- 467회 [2026-12-14] 평생 임대료 꼬박꼬박 낸 사업주, 대출 상담 가서 좌절했어.  🔑 임대료...
 
 ---
 *총 60개 기사 수집됨*
