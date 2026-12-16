@@ -1,40 +1,35 @@
 # 📰 일일 브리핑
-*2026-12-16 00:59 KST*
+*2026-12-16 18:47 KST*
 
 ---
 
 ## 🔖 보험 동향
+- [보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표](https://www.insnews.co.kr/news/articleView.html?idxno=94449)
+- [히어로로 변신한 신협 ‘어부바즈’… 신협보험 새 광고 공개](https://www.insnews.co.kr/news/articleView.html?idxno=94444)
+- [변호사 없이 AI로 소송 준비… 대형 보험사 상대 1심 승소](https://www.insnews.co.kr/news/articleView.html?idxno=94443)
 - [복합위험 커지는 산업환경… 소방·방재·보험 위험관리 협력](https://www.insnews.co.kr/news/articleView.html?idxno=94435)
 - [금감원, 통합연금포털 개편… 연금 비교·조회 편의 높인다](https://www.insnews.co.kr/news/articleView.html?idxno=94433)
-- [카카오페이손보 건강보험, 개정 후 가입자 178% 증가](https://www.insnews.co.kr/news/articleView.html?idxno=94418)
-- [금감원, 보험사기 특별 신고 성과… 155건 제보 접수](https://www.insnews.co.kr/news/articleView.html?idxno=94413)
-- [에이플러스에셋, AI 활용 ‘업무 도구 개발’ 교육 실시](https://www.insnews.co.kr/news/articleView.html?idxno=94415)
 
 ## 💰 국내 경제·금융
-- [AP시스템, 삼성 반도체 협력사 1300억에 인수](https://www.hankyung.com/article/2026121519181)
-- [은퇴 임박한 미국인들, 증시 부진에 '노심초사'](https://www.hankyung.com/article/2026121518881)
-- [필름으로 AI해킹 대비…코닥 주가 다시 달리나](https://www.hankyung.com/article/2026121518871)
-- ["반도체주 조정, 좋은 진입 기회…변동성은 계속"](https://www.hankyung.com/article/2026121518891)
-- [외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'](https://www.hankyung.com/article/2026121519271)
+- [아슬아슬 코스피…올 상승분 모두 반납한 나스닥](https://www.hankyung.com/article/2026121646121)
+- [한국 증시 흔드는 MSCI ETF 분배금](https://www.hankyung.com/article/2026121646111)
+- [약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나](https://www.hankyung.com/article/2026121646141)
+- [AI 불안에 더해진 'R의 공포'…이번주가 마지막 고비 될까](https://www.hankyung.com/article/202612164100i)
+- [치열해진 'AI 비서' 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다](https://www.hankyung.com/article/202612163990i)
 
 ## 📈 주식·시장
-- [작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증](https://www.mk.co.kr/news/it/12235043)
-- [주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝](https://www.mk.co.kr/news/stock/12234982)
-- [시총 100대 기업 75%, 한달새 목표주가 뚝](https://www.mk.co.kr/news/stock/12234918)
-- [BTS 투어 매출 5.8억달러 1위, 비욘세도 제쳐](https://www.mk.co.kr/news/stock/12234919)
-- [외국인 8거래일째 '매도 폭탄' … 코스피, 5000 내줬다 겨우 지켜](https://www.mk.co.kr/news/stock/12234917)
+- [하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]](https://www.mk.co.kr/news/stock/12235951)
+- [급락세는 일단 멈췄지만 … 방어株라던 은행도 '불안'](https://www.mk.co.kr/news/stock/12235900)
+- [ETF가 5% 이상 보유 149곳 … 운용사 입김 세진다](https://www.mk.co.kr/news/stock/12235866)
+- [이틀간 ‘삼전닉스’ 2.5조 던진 외국인, 오히려 반도체 ETF는 샀다…왜?](https://www.mk.co.kr/news/stock/12235744)
+- [초고수, 오후에도 삼전닉스 샀다…로봇·바이오는 매도[주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12235659)
 
 ## 🌏 글로벌 경제·정세
-- [한층 과감해진 시진핑, 힘 빠진 트럼프…中 과잉생산·환율조작 지적 못할 듯 [워싱턴나우+]](https://www.hankyung.com/article/202612151748i)
-- [트럼프 바로 옆자리서 관세정책 때린 시진핑](https://www.hankyung.com/article/2026121518961)
-- [트럼프·시진핑 5번 만났는데…美 "포괄적 무역합의 어렵다" [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612151504i)
-- [미중정상 1년새 4번 만났는데…"무역합의 어렵다" 토로 [워싱턴나우+]](https://www.hankyung.com/article/202612159868i)
-- [[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장](https://www.hankyung.com/article/202612151390i)
-
-## 🔥 팔로업 추천 (300회 이상)
-- 688회 [2026-12-13] 이번 주 제일 많이 본 글이야.  어떤 연예인 건물주가 20년 전 산 빌...
-- 481회 [2026-12-13] 2024년, 정년 60세가 턱밑까지 차오르며 소득 절벽이 시작됐어.  2...
-- 467회 [2026-12-14] 평생 임대료 꼬박꼬박 낸 사업주, 대출 상담 가서 좌절했어.  🔑 임대료...
+- [[포토] 팔씨름하듯…트럼프·시진핑 악수](https://www.hankyung.com/article/2026121646521)
+- ['킹달러'가 돌아왔다…달러인덱스 21개월來 최고](https://www.hankyung.com/article/2026121646501)
+- ["부모와 연 끊으라니"…10대 딸에 AI가 건넨 말에 구글 美서 피소](https://www.hankyung.com/article/2026121641957)
+- [송미령 농식품부 장관 "2030년 K푸드 미국 수출 30억달러 달성"](https://www.hankyung.com/article/202612164397i)
+- [새 비행기 늘어나는데 주가는 뚝…잘나가던 美 기업 '긴장'](https://www.hankyung.com/article/202612163161i)
 
 ---
 *총 60개 기사 수집됨*
