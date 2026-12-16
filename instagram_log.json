@@ -5007,5 +5007,12 @@
     "type": "card",
     "selected_title": "상속순위 블로그 요약 카드",
     "date": "2026-12-16 11:02"
+  },
+  {
+    "ig_post_id": "18117583573884741",
+    "type": "reels",
+    "selected_title": "상속순위 블로그 유도 릴스(애니메이션)",
+    "engine": "kb_anim",
+    "date": "2026-12-16 11:06"
   }
 ]
