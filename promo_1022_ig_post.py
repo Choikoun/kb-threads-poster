@@ -1149,16 +1149,38 @@ SSN = {
 
 
 
+YLB = {
+    'card_data': {
+        'tag': '# 유류분',
+        'hook_big': '유언으로 한 자녀에게\n몰아줬다면\n나머지는 못 받을까',
+        'hook_sub': '민법 제1112조 · 제1115조 · 제1117조 기준',
+        'points': [
+            {'title': '비율', 'body': '자녀 · 배우자\n법정상속분의 1/2\n부모는 1/3.'},
+            {'title': '형제자매', 'body': '2024년 삭제되어\n유류분이 없습니다.'},
+            {'title': '청구', 'body': '부족분은 가액으로\n청구하고\n청구일부터 이자.'},
+            {'title': '기한', 'body': '안 날부터 1년\n상속개시 후 10년.'},
+        ],
+        'closing': '기한이 가까우면\n서둘러 상담받으세요.',
+        'cta': '프로필 링크 → 블로그에 전체 정리'
+    },
+    'caption': ('유류분 비율과 청구 기한을 민법 기준으로 정리했습니다.\n\n'
+                '민법 제1112조에 따라 자녀와 배우자는 법정상속분의 2분의 1, 부모는 3분의 1이 유류분이고 형제자매는 2024년에 삭제됐습니다. 부족분은 가액으로 청구하고 청구한 날부터 이자가 붙습니다. 청구권은 상속 개시와 증여·유증을 안 때부터 1년, 상속개시 후 10년이 지나면 소멸합니다. 필자 가정으로 재산 6억에 증여 4억이면 자녀 둘 중 둘째의 유류분은 2억 5천만 원입니다. 사망보험금과 유류분의 관계는 확인하지 못했습니다.\n\n'
+                '구체적 사안은 변호사나 법률구조공단과 확인하세요. 자세한 정리는 블로그에 있습니다.\n\n'
+                '#유류분 #유류분비율 #유류분청구 #상속'),
+}
+
+
+
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else 'preview'
     if mode == 'preview':
-        for name, v in (('calc', CALC), ('gasu', GASU), ('gun', GUN), ('gaji', GAJI), ('nyun', NYUN), ('coin', COIN), ('coin2', COIN2), ('stock', STOCK), ('banap', BANAP), ('banap2', BANAP2), ('gaup', GAUP), ('nry', NRY), ('rpt', RPT), ('nbt', NBT), ('pibu', PIBU), ('sgb', SGB), ('npa', NPA), ('vat', VAT), ('inh', INH), ('ybn', YBN), ('gft', GFT), ('dae', DAE), ('jeok', JEOK), ('dong', DONG), ('gyp', GYP), ('dol', DOL), ('bdj', BDJ), ('jgs', JGS), ('jmh', JMH), ('jbi', JBI), ('gyk', GYK), ('gjb', GJB), ('sil', SIL), ('yuh', YUH), ('sbj', SBJ), ('jbn', JBN), ('chs', CHS), ('ssg', SSG), ('ypt', YPT), ('irp', IRP), ('gys', GYS), ('ypr', YPR), ('jbm', JBM), ('ysm', YSM), ('ysw', YSW), ('ysb', YSB), ('gyb', GYB), ('dyg', DYG), ('dlh', DLH), ('tgy', TGY), ('sst', SST), ('bsg', BSG), ('sgk', SGK), ('spg', SPG), ('ssn', SSN)):
+        for name, v in (('calc', CALC), ('gasu', GASU), ('gun', GUN), ('gaji', GAJI), ('nyun', NYUN), ('coin', COIN), ('coin2', COIN2), ('stock', STOCK), ('banap', BANAP), ('banap2', BANAP2), ('gaup', GAUP), ('nry', NRY), ('rpt', RPT), ('nbt', NBT), ('pibu', PIBU), ('sgb', SGB), ('npa', NPA), ('vat', VAT), ('inh', INH), ('ybn', YBN), ('gft', GFT), ('dae', DAE), ('jeok', JEOK), ('dong', DONG), ('gyp', GYP), ('dol', DOL), ('bdj', BDJ), ('jgs', JGS), ('jmh', JMH), ('jbi', JBI), ('gyk', GYK), ('gjb', GJB), ('sil', SIL), ('yuh', YUH), ('sbj', SBJ), ('jbn', JBN), ('chs', CHS), ('ssg', SSG), ('ypt', YPT), ('irp', IRP), ('gys', GYS), ('ypr', YPR), ('jbm', JBM), ('ysm', YSM), ('ysw', YSW), ('ysb', YSB), ('gyb', GYB), ('dyg', DYG), ('dlh', DLH), ('tgy', TGY), ('sst', SST), ('bsg', BSG), ('sgk', SGK), ('spg', SPG), ('ssn', SSN), ('ylb', YLB)):
             paths = cg.generate_card_set(v['card_data'], output_dir=f'_card_preview_{name}', category='insurance')
             print(name, len(paths), '장', paths[0])
     else:
-        v = {'calc': CALC, 'gasu': GASU, 'gun': GUN, 'gaji': GAJI, 'nyun': NYUN, 'coin': COIN, 'coin2': COIN2, 'stock': STOCK, 'banap': BANAP, 'banap2': BANAP2, 'gaup': GAUP, 'nry': NRY, 'rpt': RPT, 'nbt': NBT, 'pibu': PIBU, 'sgb': SGB, 'npa': NPA, 'vat': VAT, 'inh': INH, 'ybn': YBN, 'gft': GFT, 'dae': DAE, 'jeok': JEOK, 'dong': DONG, 'gyp': GYP, 'dol': DOL, 'bdj': BDJ, 'jgs': JGS, 'jmh': JMH, 'jbi': JBI, 'gyk': GYK, 'gjb': GJB, 'sil': SIL, 'yuh': YUH, 'sbj': SBJ, 'jbn': JBN, 'chs': CHS, 'ssg': SSG, 'ypt': YPT, 'irp': IRP, 'gys': GYS, 'ypr': YPR, 'jbm': JBM, 'ysm': YSM, 'ysw': YSW, 'ysb': YSB, 'gyb': GYB, 'dyg': DYG, 'dlh': DLH, 'tgy': TGY, 'sst': SST, 'bsg': BSG, 'sgk': SGK, 'spg': SPG, 'ssn': SSN}[mode]
+        v = {'calc': CALC, 'gasu': GASU, 'gun': GUN, 'gaji': GAJI, 'nyun': NYUN, 'coin': COIN, 'coin2': COIN2, 'stock': STOCK, 'banap': BANAP, 'banap2': BANAP2, 'gaup': GAUP, 'nry': NRY, 'rpt': RPT, 'nbt': NBT, 'pibu': PIBU, 'sgb': SGB, 'npa': NPA, 'vat': VAT, 'inh': INH, 'ybn': YBN, 'gft': GFT, 'dae': DAE, 'jeok': JEOK, 'dong': DONG, 'gyp': GYP, 'dol': DOL, 'bdj': BDJ, 'jgs': JGS, 'jmh': JMH, 'jbi': JBI, 'gyk': GYK, 'gjb': GJB, 'sil': SIL, 'yuh': YUH, 'sbj': SBJ, 'jbn': JBN, 'chs': CHS, 'ssg': SSG, 'ypt': YPT, 'irp': IRP, 'gys': GYS, 'ypr': YPR, 'jbm': JBM, 'ysm': YSM, 'ysw': YSW, 'ysb': YSB, 'gyb': GYB, 'dyg': DYG, 'dlh': DLH, 'tgy': TGY, 'sst': SST, 'bsg': BSG, 'sgk': SGK, 'spg': SPG, 'ssn': SSN, 'ylb': YLB}[mode]
         ig_id = ap.post_instagram(v)
         if not ig_id:
             print('발행 실패'); sys.exit(1)
-        ap.log_instagram(ig_id, {'calc': '연금 수령액 계산기 홍보', 'gasu': '가수금뜻 블로그 요약 카드', 'gun': '지역가입자건보료상한액 요약 카드', 'gaji': '가지급금뜻 블로그 요약 카드', 'nyun': '66년생국민연금수령나이 블로그 요약 카드', 'coin': '코인과세유예가능성 블로그 요약 카드', 'coin2': '코인 과세 손실 이월 불가 카드', 'stock': '비상장주식양도세율 블로그 요약 카드', 'banap': '국민연금반납금 블로그 요약 카드', 'banap2': '국민연금반납금 자격·제외조건 카드', 'gaup': '가업상속공제개정안 블로그 요약 카드', 'nry': '노란우산해지환급금 블로그 요약 카드', 'rpt': '퇴직연금세금몇프로 블로그 요약 카드', 'nbt': '신생아취득세감면 블로그 요약 카드', 'pibu': '직장피부양자뜻 블로그 요약 카드', 'sgb': '상속재산분할협의서예시 블로그 요약 카드', 'npa': '67년생국민연금수령나이 블로그 요약 카드', 'vat': '부가세납부달 블로그 요약 카드', 'inh': '자녀상속세면제한도 블로그 요약 카드', 'ybn': '상속세연부연납 블로그 요약 카드', 'gft': '증여세신고기한 블로그 요약 카드', 'dae': '대습상속 블로그 요약 카드', 'jeok': '과세전적부심사 블로그 요약 카드', 'dong': '동거주택상속공제 블로그 요약 카드', 'gyp': '증여세연부연납 블로그 요약 카드', 'dol': '달러종신보험 블로그 요약 카드', 'bdj': '부담부증여 블로그 요약 카드', 'jgs': '퇴직금중간정산 블로그 요약 카드', 'jmh': '증여세면제한도 블로그 요약 카드', 'jbi': '간병인보험 블로그 요약 카드', 'gyk': '건강보험임의계속가입 블로그 요약 카드', 'gjb': '케어네이션가족간병 블로그 요약 카드', 'sil': '실업급여조건 블로그 요약 카드', 'yuh': '육아휴직급여 블로그 요약 카드', 'sbj': '소상공인정책자금 블로그 요약 카드', 'jbn': '종부세납부기간 블로그 요약 카드', 'chs': '출산전후휴가급여 블로그 요약 카드', 'ssg': '실업급여소정급여일수 블로그 요약 카드', 'ypt': '연금저축세액공제한도 블로그 요약 카드', 'irp': 'IRP중도인출 블로그 요약 카드', 'gys': '증여세10년합산 블로그 요약 카드', 'ypr': '연금저축연금수령 블로그 요약 카드', 'jbm': '종부세물납 블로그 요약 카드', 'ysm': '연말정산의료비 블로그 요약 카드', 'ysw': '연말정산월세 블로그 요약 카드', 'ysb': '연말정산부양가족 블로그 요약 카드', 'gyb': '고용보험가입조건 블로그 요약 카드', 'dyg': '달러연금비과세 블로그 요약 카드', 'dlh': '달러연금생활자금 블로그 요약 카드', 'tgy': '퇴직연금수령방법 블로그 요약 카드', 'sst': '실손보험청구서류 블로그 요약 카드', 'bsg': '배우자상속공제 블로그 요약 카드', 'sgk': '상속세신고기한 블로그 요약 카드', 'spg': '상속포기 블로그 요약 카드', 'ssn': '상속순위 블로그 요약 카드'}[mode])
+        ap.log_instagram(ig_id, {'calc': '연금 수령액 계산기 홍보', 'gasu': '가수금뜻 블로그 요약 카드', 'gun': '지역가입자건보료상한액 요약 카드', 'gaji': '가지급금뜻 블로그 요약 카드', 'nyun': '66년생국민연금수령나이 블로그 요약 카드', 'coin': '코인과세유예가능성 블로그 요약 카드', 'coin2': '코인 과세 손실 이월 불가 카드', 'stock': '비상장주식양도세율 블로그 요약 카드', 'banap': '국민연금반납금 블로그 요약 카드', 'banap2': '국민연금반납금 자격·제외조건 카드', 'gaup': '가업상속공제개정안 블로그 요약 카드', 'nry': '노란우산해지환급금 블로그 요약 카드', 'rpt': '퇴직연금세금몇프로 블로그 요약 카드', 'nbt': '신생아취득세감면 블로그 요약 카드', 'pibu': '직장피부양자뜻 블로그 요약 카드', 'sgb': '상속재산분할협의서예시 블로그 요약 카드', 'npa': '67년생국민연금수령나이 블로그 요약 카드', 'vat': '부가세납부달 블로그 요약 카드', 'inh': '자녀상속세면제한도 블로그 요약 카드', 'ybn': '상속세연부연납 블로그 요약 카드', 'gft': '증여세신고기한 블로그 요약 카드', 'dae': '대습상속 블로그 요약 카드', 'jeok': '과세전적부심사 블로그 요약 카드', 'dong': '동거주택상속공제 블로그 요약 카드', 'gyp': '증여세연부연납 블로그 요약 카드', 'dol': '달러종신보험 블로그 요약 카드', 'bdj': '부담부증여 블로그 요약 카드', 'jgs': '퇴직금중간정산 블로그 요약 카드', 'jmh': '증여세면제한도 블로그 요약 카드', 'jbi': '간병인보험 블로그 요약 카드', 'gyk': '건강보험임의계속가입 블로그 요약 카드', 'gjb': '케어네이션가족간병 블로그 요약 카드', 'sil': '실업급여조건 블로그 요약 카드', 'yuh': '육아휴직급여 블로그 요약 카드', 'sbj': '소상공인정책자금 블로그 요약 카드', 'jbn': '종부세납부기간 블로그 요약 카드', 'chs': '출산전후휴가급여 블로그 요약 카드', 'ssg': '실업급여소정급여일수 블로그 요약 카드', 'ypt': '연금저축세액공제한도 블로그 요약 카드', 'irp': 'IRP중도인출 블로그 요약 카드', 'gys': '증여세10년합산 블로그 요약 카드', 'ypr': '연금저축연금수령 블로그 요약 카드', 'jbm': '종부세물납 블로그 요약 카드', 'ysm': '연말정산의료비 블로그 요약 카드', 'ysw': '연말정산월세 블로그 요약 카드', 'ysb': '연말정산부양가족 블로그 요약 카드', 'gyb': '고용보험가입조건 블로그 요약 카드', 'dyg': '달러연금비과세 블로그 요약 카드', 'dlh': '달러연금생활자금 블로그 요약 카드', 'tgy': '퇴직연금수령방법 블로그 요약 카드', 'sst': '실손보험청구서류 블로그 요약 카드', 'bsg': '배우자상속공제 블로그 요약 카드', 'sgk': '상속세신고기한 블로그 요약 카드', 'spg': '상속포기 블로그 요약 카드', 'ssn': '상속순위 블로그 요약 카드', 'ylb': '유류분 블로그 요약 카드'}[mode])
         print('IG 발행 완료:', ig_id)
