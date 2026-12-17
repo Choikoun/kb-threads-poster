@@ -1,35 +1,35 @@
 # 📰 일일 브리핑
-*2026-12-16 18:47 KST*
+*2026-12-17 11:16 KST*
 
 ---
 
 ## 🔖 보험 동향
+- [삼성화재, 금융권 불법사금융 근절 행보에 힘 보태](https://www.insnews.co.kr/news/articleView.html?idxno=94480)
+- [보험대리점협회, 법무법인 YK와 손잡고 설계사 법률상담 지원](https://www.insnews.co.kr/news/articleView.html?idxno=94468)
 - [보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표](https://www.insnews.co.kr/news/articleView.html?idxno=94449)
 - [히어로로 변신한 신협 ‘어부바즈’… 신협보험 새 광고 공개](https://www.insnews.co.kr/news/articleView.html?idxno=94444)
 - [변호사 없이 AI로 소송 준비… 대형 보험사 상대 1심 승소](https://www.insnews.co.kr/news/articleView.html?idxno=94443)
-- [복합위험 커지는 산업환경… 소방·방재·보험 위험관리 협력](https://www.insnews.co.kr/news/articleView.html?idxno=94435)
-- [금감원, 통합연금포털 개편… 연금 비교·조회 편의 높인다](https://www.insnews.co.kr/news/articleView.html?idxno=94433)
 
 ## 💰 국내 경제·금융
-- [아슬아슬 코스피…올 상승분 모두 반납한 나스닥](https://www.hankyung.com/article/2026121646121)
-- [한국 증시 흔드는 MSCI ETF 분배금](https://www.hankyung.com/article/2026121646111)
-- [약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나](https://www.hankyung.com/article/2026121646141)
-- [AI 불안에 더해진 'R의 공포'…이번주가 마지막 고비 될까](https://www.hankyung.com/article/202612164100i)
-- [치열해진 'AI 비서' 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다](https://www.hankyung.com/article/202612163990i)
+- [중국서 터진 악재에 휘청…오히려 '저평가 매력' 부각](https://www.hankyung.com/article/202612175520i)
+- [한국 증시 30일 폐장…내년 1월4일 오전 10시 개장](https://www.hankyung.com/article/2026121757076)
+- [한국투자증권, ELW 236종목 신규 상장](https://www.hankyung.com/article/2026121755896)
+- [주가 80% 폭락하더니…하루 만에 17% 급등 '반전' [종목+]](https://www.hankyung.com/article/2026121755136)
+- [[개장시황] 美 반도체 급등에 코스피 5100선...SK하이닉스 4%대 상승](https://www.hankyung.com/article/202612175379i)
 
 ## 📈 주식·시장
-- [하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]](https://www.mk.co.kr/news/stock/12235951)
-- [급락세는 일단 멈췄지만 … 방어株라던 은행도 '불안'](https://www.mk.co.kr/news/stock/12235900)
-- [ETF가 5% 이상 보유 149곳 … 운용사 입김 세진다](https://www.mk.co.kr/news/stock/12235866)
-- [이틀간 ‘삼전닉스’ 2.5조 던진 외국인, 오히려 반도체 ETF는 샀다…왜?](https://www.mk.co.kr/news/stock/12235744)
-- [초고수, 오후에도 삼전닉스 샀다…로봇·바이오는 매도[주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12235659)
+- [트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기](https://www.mk.co.kr/news/economy/12236480)
+- [[MK시그널] DXC 테크놀러지 매도신호 포착, 수익률 24.5% 달성](https://www.mk.co.kr/news/stock/12236462)
+- [“삼성전자, 환율 낮춰도 2027년 최대 이익”…DS투자증권, 목표가 53만원 유지](https://www.mk.co.kr/news/stock/12236435)
+- [코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라](https://www.mk.co.kr/news/stock/12236429)
+- [[MK시그널] LG이노텍, FC-BGA 대규모 투자와 AI 기판 성장 모멘텀 등에 주가 상승세... MK시그널 추천 후 상승률 20.18% 기록](https://www.mk.co.kr/news/stock/12236413)
 
 ## 🌏 글로벌 경제·정세
-- [[포토] 팔씨름하듯…트럼프·시진핑 악수](https://www.hankyung.com/article/2026121646521)
-- ['킹달러'가 돌아왔다…달러인덱스 21개월來 최고](https://www.hankyung.com/article/2026121646501)
-- ["부모와 연 끊으라니"…10대 딸에 AI가 건넨 말에 구글 美서 피소](https://www.hankyung.com/article/2026121641957)
-- [송미령 농식품부 장관 "2030년 K푸드 미국 수출 30억달러 달성"](https://www.hankyung.com/article/202612164397i)
-- [새 비행기 늘어나는데 주가는 뚝…잘나가던 美 기업 '긴장'](https://www.hankyung.com/article/202612163161i)
+- [하버드 울고 예일 웃었다…美 연구비 판도 바꾼 트럼프](https://www.hankyung.com/article/202612175455i)
+- ['엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개](https://www.hankyung.com/article/202612175565i)
+- [아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략](https://www.hankyung.com/article/202612175471i)
+- [[밤사이 해외뉴스 영상] '트럼프 쇼'로 전락한 G20 정상회의…美 우회하는 세계 정상들](https://www.hankyung.com/article/202612175351i)
+- [AI가 일자리 없애는 진짜 방식…대량 해고 아닌 '조용한 채용 동결'](https://www.hankyung.com/article/202612175218i)
 
 ---
 *총 60개 기사 수집됨*
