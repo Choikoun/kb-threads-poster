@@ -1,35 +1,35 @@
 # 📰 일일 브리핑
-*2026-12-17 11:16 KST*
+*2026-12-18 10:26 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [삼성화재, 금융권 불법사금융 근절 행보에 힘 보태](https://www.insnews.co.kr/news/articleView.html?idxno=94480)
-- [보험대리점협회, 법무법인 YK와 손잡고 설계사 법률상담 지원](https://www.insnews.co.kr/news/articleView.html?idxno=94468)
-- [보험연수원, 부원장 인사권 회복 추진… 연내 이사회 의결 목표](https://www.insnews.co.kr/news/articleView.html?idxno=94449)
-- [히어로로 변신한 신협 ‘어부바즈’… 신협보험 새 광고 공개](https://www.insnews.co.kr/news/articleView.html?idxno=94444)
-- [변호사 없이 AI로 소송 준비… 대형 보험사 상대 1심 승소](https://www.insnews.co.kr/news/articleView.html?idxno=94443)
+- [생명·손해보험협회, 보험범죄방지 기여자 124명 시상](https://www.insnews.co.kr/news/articleView.html?idxno=94507)
+- [우리은행장 “AI 악용 해킹, 2차 인증까지 우회… 원점서 재점검”](https://www.insnews.co.kr/news/articleView.html?idxno=94508)
+- [화재보험협회, 경북 영덕군 마을회관에 AI CCTV 지원… 화재·낙상 조기 감지](https://www.insnews.co.kr/news/articleView.html?idxno=94502)
+- [보험대리점협회, 대형 GA 소비자보호 책임자 워크숍 개최](https://www.insnews.co.kr/news/articleView.html?idxno=94498)
+- [AIA생명, 소아암 환아 5000명에 23년간 나눔 실천](https://www.insnews.co.kr/news/articleView.html?idxno=94489)
 
 ## 💰 국내 경제·금융
-- [중국서 터진 악재에 휘청…오히려 '저평가 매력' 부각](https://www.hankyung.com/article/202612175520i)
-- [한국 증시 30일 폐장…내년 1월4일 오전 10시 개장](https://www.hankyung.com/article/2026121757076)
-- [한국투자증권, ELW 236종목 신규 상장](https://www.hankyung.com/article/2026121755896)
-- [주가 80% 폭락하더니…하루 만에 17% 급등 '반전' [종목+]](https://www.hankyung.com/article/2026121755136)
-- [[개장시황] 美 반도체 급등에 코스피 5100선...SK하이닉스 4%대 상승](https://www.hankyung.com/article/202612175379i)
+- [엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다](https://www.mk.co.kr/news/stock/12237559)
+- [[MK시그널] 한화시스템, 위성 및 방산 분야 모멘텀 강화 등에 주가 상승세... MK시그널 추천 후 상승률 14.91% 기록](https://www.mk.co.kr/news/stock/12237558)
+- [교보생명, 퇴직연금 보험업계 최우수사업자 선정](https://www.mk.co.kr/news/economy/12237556)
+- [[속보] 이 대통령 지지율 31%…2주째 급락하며 최저치[한국갤럽]](https://www.mk.co.kr/news/politics/12237548)
+- [SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12237546)
 
 ## 📈 주식·시장
-- [트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기](https://www.mk.co.kr/news/economy/12236480)
-- [[MK시그널] DXC 테크놀러지 매도신호 포착, 수익률 24.5% 달성](https://www.mk.co.kr/news/stock/12236462)
-- [“삼성전자, 환율 낮춰도 2027년 최대 이익”…DS투자증권, 목표가 53만원 유지](https://www.mk.co.kr/news/stock/12236435)
-- [코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라](https://www.mk.co.kr/news/stock/12236429)
-- [[MK시그널] LG이노텍, FC-BGA 대규모 투자와 AI 기판 성장 모멘텀 등에 주가 상승세... MK시그널 추천 후 상승률 20.18% 기록](https://www.mk.co.kr/news/stock/12236413)
+- [엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다](https://www.mk.co.kr/news/stock/12237559)
+- [[MK시그널] 한화시스템, 위성 및 방산 분야 모멘텀 강화 등에 주가 상승세... MK시그널 추천 후 상승률 14.91% 기록](https://www.mk.co.kr/news/stock/12237558)
+- [SK하이닉스 담고 삼성전자 던졌다…초고수, 22% 뛴 다우데이타도 정리[주식 초고수는 지금]](https://www.mk.co.kr/news/stock/12237546)
+- [현대모비스, 1조6000억원 매수청구에도 램프사업 분할 추진](https://www.mk.co.kr/news/business/12237537)
+- [“램프 사업부 분할 추진 가능성”…한투증권, 현대모비스 목표주가 64만원](https://www.mk.co.kr/news/stock/12237450)
 
 ## 🌏 글로벌 경제·정세
-- [하버드 울고 예일 웃었다…美 연구비 판도 바꾼 트럼프](https://www.hankyung.com/article/202612175455i)
-- ['엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개](https://www.hankyung.com/article/202612175565i)
-- [아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략](https://www.hankyung.com/article/202612175471i)
-- [[밤사이 해외뉴스 영상] '트럼프 쇼'로 전락한 G20 정상회의…美 우회하는 세계 정상들](https://www.hankyung.com/article/202612175351i)
-- [AI가 일자리 없애는 진짜 방식…대량 해고 아닌 '조용한 채용 동결'](https://www.hankyung.com/article/202612175218i)
+- [교보생명, 퇴직연금 보험업계 최우수사업자 선정](https://www.mk.co.kr/news/economy/12237556)
+- [수억원 ‘예금’ 신고한 공직자…뜯어보니 삼전·닉스 담은 ETF](https://www.mk.co.kr/news/stock/12237349)
+- [19조 선물보따리면 산타랠리 기대해도 될까요…미래기금 증시투입](https://www.mk.co.kr/news/stock/12237120)
+- [[포토] 보험범죄 근절한 경찰·보험사 직원들](https://www.mk.co.kr/news/economy/12237004)
+- [정부 "2028년 로보택시 상용화"…운영 주체·보험 문제 첩첩산중](https://www.mk.co.kr/news/economy/12236945)
 
 ---
-*총 60개 기사 수집됨*
+*총 50개 기사 수집됨*
