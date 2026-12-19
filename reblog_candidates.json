@@ -6698,7 +6698,11 @@
     "likes": 2,
     "replies": 4,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "17992714712877978",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "18028206644916556",
@@ -6709,7 +6713,11 @@
     "likes": 0,
     "replies": 5,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "18206229376378197",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "18170623543463251",
@@ -6720,7 +6728,11 @@
     "likes": 0,
     "replies": 4,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "18000184371062056",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "17913865488520416",
@@ -6731,7 +6743,11 @@
     "likes": 0,
     "replies": 3,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "17898836775438342",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "18093099452659264",
@@ -6742,7 +6758,11 @@
     "likes": 0,
     "replies": 2,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "18113188517254458",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "18073016609740039",
@@ -6753,7 +6773,11 @@
     "likes": 0,
     "replies": 3,
     "media_type": "IMAGE",
-    "reblog_date": "2026-12-19"
+    "reblog_date": "2026-12-19",
+    "reposted": true,
+    "reposted_id": "18127523252062206",
+    "reposted_date": "2026-12-19",
+    "remixed": true
   },
   {
     "id": "18102439844636213",

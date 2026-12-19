@@ -1,8 +1,8 @@
 {
-  "business": 16,
-  "economy": 20,
+  "business": 4,
+  "economy": 16,
   "insurance": 8,
-  "policy": 6,
-  "government": 8,
+  "policy": 11,
+  "government": 5,
   "trend": 16
 }
