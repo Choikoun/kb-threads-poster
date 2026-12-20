@@ -1,5 +1,5 @@
 # 📰 일일 브리핑
-*2026-12-19 10:11 KST*
+*2026-12-20 09:49 KST*
 
 ---
 
@@ -11,25 +11,25 @@
 - [현대해상, 한국선급·비즐리와 선박 사이버보험 국내 도입 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94515)
 
 ## 💰 국내 경제·금융
-- [뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]](https://www.hankyung.com/article/2026121999507)
-- [로보틱스 프리미엄 사라진 현대차그룹… "상반기 방어, 하반기 피지컬 AI 공략"](https://www.hankyung.com/article/202612189145i)
-- ["코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야"](https://www.hankyung.com/article/202612176918i)
-- [최고 90% 넘는 반도체 이익률…대형 5사 비교해보니](https://www.hankyung.com/article/202612189231i)
-- [SK스퀘어, 비핵심 계열사 정리 속도…AI·반도체 투자에 집중](https://www.hankyung.com/article/2026121895736)
+- ['산타랠리' 시동 거는 코스피…증권가 "5800선 간다" [주간전망]](https://www.hankyung.com/article/2026121896566)
+- [코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]](https://www.hankyung.com/article/2026121893846)
+- ["AI 체르노빌 터질수도"…구글 핵심 연구원의 섬뜩한 경고](https://www.hankyung.com/article/2026121902957)
+- [하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]](https://www.hankyung.com/article/2026121883486)
+- [뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]](https://www.hankyung.com/article/202612190129i)
 
 ## 📈 주식·시장
+- [“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고](https://www.mk.co.kr/news/stock/12238482)
+- [호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피](https://www.mk.co.kr/news/stock/12238408)
+- [역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”](https://www.mk.co.kr/news/stock/12238324)
 - [삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?](https://www.mk.co.kr/news/stock/12238221)
 - [“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까](https://www.mk.co.kr/news/business/12237859)
-- [“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등](https://www.mk.co.kr/news/business/12238072)
-- [테슬라 의장 연임 반대한 국민연금 왜?](https://www.mk.co.kr/news/stock/12238029)
-- [마이크론 호실적도 '반도체 투심' 못 살렸다](https://www.mk.co.kr/news/stock/12238026)
 
 ## 🌏 글로벌 경제·정세
-- [책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]](https://www.hankyung.com/article/202612199868i)
-- [트럼프 "내년 김정은과 회동 일정 잡힐듯"…남북 대화 촉구도](https://www.hankyung.com/article/2026121999907)
-- [코인 띄우더니 정작 본인은…돈방석 앉은 트럼프 '투자 본능'](https://www.hankyung.com/article/2026121895041)
-- [일본은행, 기준금리 年1.5%로 인상…31년 만에 최고](https://www.hankyung.com/article/2026121895031)
-- [美의회 '트럼프 거부권' 제동…공화당도 등 돌렸다](https://www.hankyung.com/article/2026121895011)
+- ["일본행 비행기표까지 끊었는데"…日 스키장에 무슨 일이](https://www.hankyung.com/article/2026121904387)
+- [엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속](https://www.hankyung.com/article/2026121903517)
+- ['라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통](https://www.hankyung.com/article/2026121903417)
+- [[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행](https://www.hankyung.com/article/2026121901987)
+- [李대통령 "우리 스스로 방어해야"…트럼프는 '미군 철수' 엄포](https://www.hankyung.com/article/2026121901867)
 
 ---
 *총 60개 기사 수집됨*
