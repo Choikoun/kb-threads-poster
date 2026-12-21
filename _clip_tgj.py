@@ -4,7 +4,12 @@ def sh(*a): return subprocess.run(a, capture_output=True, text=True, encoding='u
 runs = None
 for _ in range(5):
     try:
-        runs = json.loads(sh('gh','run','list','--workflow=blog_reel_now.yml','-L','1','--json','databaseId,createdAt')); break
+        runs = json.loads(sh('gh','run','list','--workflow=blog_reel_now.yml','-L','1','--json','databaseId,createdAt'))
+        import datetime
+        age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(runs[0]['createdAt'].replace('Z','+00:00'))).total_seconds()
+        if age > 900:
+            time.sleep(15); continue
+        break
     except Exception:
         time.sleep(10)
 rid = str(runs[0]['databaseId']); print('run', rid)
