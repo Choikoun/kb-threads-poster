@@ -1,35 +1,35 @@
 # 📰 일일 브리핑
-*2026-12-20 09:49 KST*
+*2026-12-21 10:10 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [iFA, 보험산업 ‘디지털 전환’ 공로로 재정경제부 장관 표창](https://www.insnews.co.kr/news/articleView.html?idxno=94522)
-- [서민금융진흥원, ‘금융사기 예방 숏폼 공모전’ 수상작 9편 공개](https://www.insnews.co.kr/news/articleView.html?idxno=94520)
-- [KB국민은행, 연금 수령·유언대용신탁 고객에 ‘헬스케어 서비스’ 제공](https://www.insnews.co.kr/news/articleView.html?idxno=94517)
-- [수익률·맞춤관리 통했다… 교보생명, 퇴직연금사업자 평가 보험업계 1위](https://www.insnews.co.kr/news/articleView.html?idxno=94516)
-- [현대해상, 한국선급·비즐리와 선박 사이버보험 국내 도입 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94515)
+- [GA 판매수수료 분급제 시행 임박… 계약체결비용 대체안 윤곽](https://www.insnews.co.kr/news/articleView.html?idxno=94529)
+- [[시론] 보험소비자보호, 이제는 실천이다](https://www.insnews.co.kr/news/articleView.html?idxno=94506)
+- [[신문로] 숏폼과 AI 시대, 짧은 보험광고와 긴 신뢰](https://www.insnews.co.kr/news/articleView.html?idxno=94505)
+- [장수위험 커지는데 연금보험 공급은 감소… 노후소득 보장 확대 과제](https://www.insnews.co.kr/news/articleView.html?idxno=94486)
+- [연말정산 보험료 공제, 아는 만큼 돌려받는다](https://www.insnews.co.kr/news/articleView.html?idxno=94479)
 
 ## 💰 국내 경제·금융
-- ['산타랠리' 시동 거는 코스피…증권가 "5800선 간다" [주간전망]](https://www.hankyung.com/article/2026121896566)
-- [코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]](https://www.hankyung.com/article/2026121893846)
-- ["AI 체르노빌 터질수도"…구글 핵심 연구원의 섬뜩한 경고](https://www.hankyung.com/article/2026121902957)
-- [하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]](https://www.hankyung.com/article/2026121883486)
-- [뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]](https://www.hankyung.com/article/202612190129i)
+- [일양약품, 놀텍 적응증 추가 임상 결과 수령 소식에 '급등'](https://www.hankyung.com/article/2026122120426)
+- [석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'](https://www.hankyung.com/article/2026122119586)
+- [[개장시황] 기아 시총 추월한 현대모비스 … 美 기술주 훈풍에 보안·로봇株 급등](https://www.hankyung.com/article/202612211962i)
+- [코스피, 1%대 상승해 5200선 회복…코스닥도 오름세](https://www.hankyung.com/article/2026122119316)
+- ['코스닥 새내기' 인터엑스, 상장 첫날 장 초반 '따블' 넘어](https://www.hankyung.com/article/2026122119616)
 
 ## 📈 주식·시장
-- [“삼전·하이닉스 싸긴 한데”…맥쿼리가 내년 AI 투자에 던진 경고](https://www.mk.co.kr/news/stock/12238482)
-- [호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피](https://www.mk.co.kr/news/stock/12238408)
-- [역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”](https://www.mk.co.kr/news/stock/12238324)
-- [삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?](https://www.mk.co.kr/news/stock/12238221)
-- [“내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까](https://www.mk.co.kr/news/business/12237859)
+- [[MK시그널] 콤프X 인터내셔널 매도신호 포착, 수익률 44.2% 달성](https://www.mk.co.kr/news/stock/12239025)
+- [코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승](https://www.mk.co.kr/news/stock/12239007)
+- [[MK시그널] 하나마이크론, 패키징 외주 확대 및 호실적 등에 주가 상승세... MK시그널 추천 후 상승률 16.86% 기록](https://www.mk.co.kr/news/stock/12239002)
+- [“SK, 중복상장 우려 해소”…목표주가 95만→70만원](https://www.mk.co.kr/news/stock/12238910)
+- [우진플라임, ‘IPF Japan 2026’ 성료…발포성형·자동화로 일본 공략](https://www.mk.co.kr/news/stock/12238891)
 
 ## 🌏 글로벌 경제·정세
-- ["일본행 비행기표까지 끊었는데"…日 스키장에 무슨 일이](https://www.hankyung.com/article/2026121904387)
-- [엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속](https://www.hankyung.com/article/2026121903517)
-- ['라이브러리 바'로 李대통령 안내한 트럼프…격의없는 소통](https://www.hankyung.com/article/2026121903417)
-- [[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행](https://www.hankyung.com/article/2026121901987)
-- [李대통령 "우리 스스로 방어해야"…트럼프는 '미군 철수' 엄포](https://www.hankyung.com/article/2026121901867)
+- [트럼프, 리사 쿡 Fed 이사 해임 재추진…중앙은행 독립성 또 흔들](https://www.hankyung.com/article/202612211757i)
+- ["의원·보좌진 성적 관계 금지"…美의회 칼 빼들었다](https://www.hankyung.com/article/2026122014237)
+- [日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다](https://www.hankyung.com/article/2026122013121)
+- [AI 비서가 주식도 알아서 사고판다](https://www.hankyung.com/article/2026122013101)
+- [트럼프 "무역적자 해결하라" 으름장…삼전닉스 투자 압박 세질 듯](https://www.hankyung.com/article/2026122013081)
 
 ---
 *총 60개 기사 수집됨*
