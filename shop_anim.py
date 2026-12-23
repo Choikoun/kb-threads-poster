@@ -14,7 +14,7 @@ from video_poster import generate_narration_timed, get_audio_duration, pick_bgm,
 
 W, H, FPS = 1080, 1920, 30
 TEMPO = float(os.environ.get('SHOP_TEMPO') or 1.2)   # 10-26: 말투 지시 때문에 길어진 영상(1:55)을 줄이려 1.2배
-TTS_STYLE = os.environ.get('SHOP_TTS_STYLE') or '자연스럽고 또렷하게, 조금 빠른 속도로 읽어 주세요: '
+TTS_STYLE = os.environ.get('SHOP_TTS_STYLE') or 'Say clearly and naturally, at a slightly fast pace: '
 c = hex_to_rgb
 NAVY, GOLD, RED, GREEN = '#1B2A4A', '#B8925A', '#D9534F', '#2F9D6F'
 
