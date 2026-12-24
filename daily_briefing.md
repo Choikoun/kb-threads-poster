@@ -1,35 +1,35 @@
 # 📰 일일 브리핑
-*2026-12-23 11:09 KST*
+*2026-12-24 11:26 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [하나금융그룹, 금융 특화 AI 통합 플랫폼 도입… 업무 자동화 확대](https://www.insnews.co.kr/news/articleView.html?idxno=94596)
-- [실손보험료 부담된다면… 5세대 전환 할인·선택형 특약 활용](https://www.insnews.co.kr/news/articleView.html?idxno=94597)
-- [예금보험공사, ‘AI 윤리’ 준수 선포… 책임 있는 AI 활용 강화](https://www.insnews.co.kr/news/articleView.html?idxno=94595)
-- [한화생명, 군 장병 금융사기 예방·자산형성 돕는다](https://www.insnews.co.kr/news/articleView.html?idxno=94594)
-- [농협손해보험, 홈페이지·모바일 앱 개편 기념 ‘고객 감사 이벤트’ 실시](https://www.insnews.co.kr/news/articleView.html?idxno=94593)
+- [예금보험공사, 생성형 AI 기반 대국민 안내 서비스 ‘예솜AI’ 개시](https://www.insnews.co.kr/news/articleView.html?idxno=94652)
+- [박성훈 의원, 보험 불완전판매 방지 법안 발의… GA 설명의무 법제화 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94649)
+- [보험설계사 커뮤니티 ‘보만세’, 현장 소통 역할 확대](https://www.insnews.co.kr/news/articleView.html?idxno=94645)
+- [AIA생명, 축구부터 K-팝·마라톤까지… 8천여명과 실천한 ‘나눔’](https://www.insnews.co.kr/news/articleView.html?idxno=94642)
+- [금융보안원, 내년 금융사 보안 진단 확대… AI 위협 대응도 점검](https://www.insnews.co.kr/news/articleView.html?idxno=94641)
 
 ## 💰 국내 경제·금융
-- [최악으로 가는 美·中 갈등 … '공급망 전쟁'에 떠오르는 수혜주는](https://www.hankyung.com/article/202612236969i)
-- [美 대중 반도체 수출통제 강화에 희토류주 급등…유니온머티리얼 上](https://www.hankyung.com/article/2026122370296)
-- [[개장시황] 미 반도체주 급락에도 코스피 상승 출발…"악재 전날 선반영"](https://www.hankyung.com/article/202612236902i)
-- [美 반도체주 급락에도 코스피 상승 출발…삼성전자·하이닉스 강세](https://www.hankyung.com/article/2026122369476)
-- [엠디에스코리아, 상장 첫날 장 초반 100%대 '급등'](https://www.hankyung.com/article/2026122369416)
+- [“새해 AI 인프라 수주株 강세”…GS건설·삼성E&A 등 건설업 주목](https://www.hankyung.com/article/202612240157i)
+- [빚내서 회사 주식 샀다가…루닛 경영진 '312억 매도' 예고 [종목+]](https://www.hankyung.com/article/2026122498976)
+- ['나스닥 ETF' 美에 역수출한 타임폴리오…"제일 큰 판에서 붙어볼 것"](https://www.hankyung.com/article/202612188720i)
+- [[개장시황] 미중 무역 휴전 연장…코스피, 이틀 연속 반등](https://www.hankyung.com/article/202612249790i)
+- [애플·삼성에 부품 팔더니…로봇 타고 주가 19% 껑충 뛴 회사](https://www.hankyung.com/article/2026122498386)
 
 ## 📈 주식·시장
-- [[MK시그널] 피델리티 D & D 뱅코프 매도신호 포착, 수익률 30.6% 달성](https://www.mk.co.kr/news/stock/12241032)
-- [美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수](https://www.mk.co.kr/news/stock/12241005)
-- [[MK시그널] LG전자, AI 데이터센터 냉각 솔루션 및 로보틱스 신사업 모멘텀 부각 등에 주가 상승률 12.19% 기록](https://www.mk.co.kr/news/stock/12240981)
-- [“LG, 내년 실적 두 자릿수 성장 전망…주주환원 확대 기대”](https://www.mk.co.kr/news/stock/12240959)
-- [토마토시스템, 전 직원 AI 실무교육 완료…AX 전환 속도](https://www.mk.co.kr/news/stock/12240941)
+- [美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승](https://www.mk.co.kr/news/stock/12241966)
+- [[MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록](https://www.mk.co.kr/news/stock/12241965)
+- [머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요](https://www.mk.co.kr/news/business/12241916)
+- [내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다](https://www.mk.co.kr/news/stock/12241251)
+- [회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스](https://www.mk.co.kr/news/stock/12241801)
 
 ## 🌏 글로벌 경제·정세
-- [1억달러 건물 4분의1 값에 꿀꺽…트럼프, 이해충돌 논란](https://www.hankyung.com/article/202612237115i)
-- [美 의회 만장일치로 통과시킨 반도체법…트럼프는 '부정적'](https://www.hankyung.com/article/2026122370801)
-- [트럼프, 이스라엘 신임 총리와 첫 정상회담…이란 등 중동 현안 논의](https://www.hankyung.com/article/2026122366867)
-- [트럼프 "AI 칩 수출통제법, 반도체株 크게 끌어내릴 수도"](https://www.hankyung.com/article/202612237004i)
-- ['엔비디아, 이게 끝이 아니라고?'…S&P 경고장에 개미들 철렁](https://www.hankyung.com/article/202612236963i)
+- [성능 논란에도…NYT가 한국 '모두의 AI'에 주목한 까닭](https://www.hankyung.com/article/202612249810i)
+- [中 눈치보는 트럼프…"반도체 수출통제법이 美농업 위협" 주장 [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612249680i)
+- [수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다](https://www.hankyung.com/article/202612249678i)
+- [中 눈치보는 트럼프 "블랙웰 빼고 나머진 中에 팔아야" 주장 [워싱턴나우+]](https://www.hankyung.com/article/202612249327i)
+- [“중동 전쟁 끝나면 원유 쏟아진다”…월가, 내년 국제유가 75달러 전망](https://www.hankyung.com/article/202612249639i)
 
 ---
 *총 60개 기사 수집됨*
