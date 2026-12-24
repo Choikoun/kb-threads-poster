@@ -127,8 +127,8 @@ def preview(scenes, seconds=3.0, d='_tmp_kb'):
 
 
 # 음성: 2026-10-28 사용자 선택(Gemini Aoede·빠른 표현 주문, G 샘플). KB_VOICE 로 바꾸고, Gemini 한도·오류 시 기존 SunHi 로 되돌린다.
-# 한국어 말투 지시문은 새 TTS 모델이 대본처럼 소리 내어 읽는다(12-21·12-23 영상에서 확인). 영어 지시문은 읽지 않는다.
-KB_EXPR_STYLE = 'Say in a natural, upbeat, fast pace, like explaining to a friend, with natural intonation and a short emphasis only before key numbers: '
+# 말투 지시문은 한국어든 영어든 대본처럼 소리 내어 읽힌다(12-21~24 영상 확인). shop_anim.gemini_tts 는 style 을 붙이지 않는다.
+KB_EXPR_STYLE = ''
 KB_TEMPO = float(os.environ.get('KB_TEMPO') or 1.5)
 
 

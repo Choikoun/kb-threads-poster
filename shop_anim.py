@@ -172,7 +172,8 @@ def gemini_tts(text, wav_path, voice='Kore', style=''):
     24kHz 16bit PCM을 wav로 저장하고 길이(초)를 반환. 단어 타임스탬프는 없음."""
     import base64, wave, requests, time, re
     key = os.environ.get('GEMINI_API_KEY') or os.environ.get('GOOGLE_API_KEY')
-    body = {'contents': [{'parts': [{'text': style + text}]}],
+    # 2026-12-24: 말투 지시문은 언어와 상관없이 음성으로 읽혔음(12-18~24 영상 확인). style 은 받아도 붙이지 않는다.
+    body = {'contents': [{'parts': [{'text': text}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}
     pcm = None
