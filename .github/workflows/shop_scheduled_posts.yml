@@ -4,11 +4,6 @@ name: 쇼핑 릴스 예약 게시 (인스타그램·스레드)
 # 11-07, 11-08 오전 9시 20분(KST) = 00:20 UTC. 필요한 시크릿: SHOP_IG_LOGIN_TOKEN, SHOP_IG_USER_ID, SHOP_THREADS_ACCESS_TOKEN
 # 수동 실행(workflow_dispatch)의 item 에 pot 또는 rice 를 넣으면 날짜와 무관하게 해당 건을 올린다.
 on:
-  schedule:
-    - cron: '20 0 7 11 *'
-    - cron: '20 0 8 11 *'
-    - cron: '20 0 9 11 *'
-    - cron: '20 2 10 11 *'
   workflow_dispatch:
     inputs:
       item:
