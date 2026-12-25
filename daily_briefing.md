@@ -1,35 +1,40 @@
 # 📰 일일 브리핑
-*2026-12-24 11:26 KST*
+*2026-12-25 11:26 KST*
 
 ---
 
 ## 🔖 보험 동향
+- [KB손해보험, AX 중심 조직 재편…미래성장전략 강화](https://www.insnews.co.kr/news/articleView.html?idxno=94664)
+- [[인사] KB손해보험](https://www.insnews.co.kr/news/articleView.html?idxno=94663)
+- [보험대리점협회, GA 판매수수료 분급제 앞두고 지급체계 정비 주문](https://www.insnews.co.kr/news/articleView.html?idxno=94661)
+- [한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속](https://www.insnews.co.kr/news/articleView.html?idxno=94660)
 - [예금보험공사, 생성형 AI 기반 대국민 안내 서비스 ‘예솜AI’ 개시](https://www.insnews.co.kr/news/articleView.html?idxno=94652)
-- [박성훈 의원, 보험 불완전판매 방지 법안 발의… GA 설명의무 법제화 추진](https://www.insnews.co.kr/news/articleView.html?idxno=94649)
-- [보험설계사 커뮤니티 ‘보만세’, 현장 소통 역할 확대](https://www.insnews.co.kr/news/articleView.html?idxno=94645)
-- [AIA생명, 축구부터 K-팝·마라톤까지… 8천여명과 실천한 ‘나눔’](https://www.insnews.co.kr/news/articleView.html?idxno=94642)
-- [금융보안원, 내년 금융사 보안 진단 확대… AI 위협 대응도 점검](https://www.insnews.co.kr/news/articleView.html?idxno=94641)
 
 ## 💰 국내 경제·금융
-- [“새해 AI 인프라 수주株 강세”…GS건설·삼성E&A 등 건설업 주목](https://www.hankyung.com/article/202612240157i)
-- [빚내서 회사 주식 샀다가…루닛 경영진 '312억 매도' 예고 [종목+]](https://www.hankyung.com/article/2026122498976)
-- ['나스닥 ETF' 美에 역수출한 타임폴리오…"제일 큰 판에서 붙어볼 것"](https://www.hankyung.com/article/202612188720i)
-- [[개장시황] 미중 무역 휴전 연장…코스피, 이틀 연속 반등](https://www.hankyung.com/article/202612249790i)
-- [애플·삼성에 부품 팔더니…로봇 타고 주가 19% 껑충 뛴 회사](https://www.hankyung.com/article/2026122498386)
+- [삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택](https://www.hankyung.com/article/202612241223i)
+- [성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?](https://www.hankyung.com/article/202612240972i)
+- [트럼프 "수출통제법 서명"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]](https://www.hankyung.com/article/202612251783i)
+- ['산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]](https://www.hankyung.com/article/2026122517667)
+- [산타랠리 기대감…트럼프 "수출 규제 법안 서명" 발언에 반도체株 발목[월가 업&다운]](https://www.hankyung.com/article/202612251685i)
 
 ## 📈 주식·시장
-- [美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승](https://www.mk.co.kr/news/stock/12241966)
-- [[MK시그널] 피에스케이, PR 스트립 경쟁력과 실적 호조 등에 주가 상승세... MK시그널 추천 후 상승률 24.91% 기록](https://www.mk.co.kr/news/stock/12241965)
-- [머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요](https://www.mk.co.kr/news/business/12241916)
-- [내년 삼전닉스 260조 주주환원 전망 … 코스피 수급 판이 바뀐다](https://www.mk.co.kr/news/stock/12241251)
-- [회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스](https://www.mk.co.kr/news/stock/12241801)
+- [“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니](https://www.mk.co.kr/news/stock/12242729)
+- [KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로](https://www.mk.co.kr/news/society/12242713)
+- [국민연금, 상승장때 늘린 국내주식 한도 다시 낮춰](https://www.mk.co.kr/news/stock/12242674)
+- [“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유](https://www.mk.co.kr/news/it/12242612)
+- [코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락](https://www.mk.co.kr/news/stock/12242371)
 
 ## 🌏 글로벌 경제·정세
-- [성능 논란에도…NYT가 한국 '모두의 AI'에 주목한 까닭](https://www.hankyung.com/article/202612249810i)
-- [中 눈치보는 트럼프…"반도체 수출통제법이 美농업 위협" 주장 [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612249680i)
-- [수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다](https://www.hankyung.com/article/202612249678i)
-- [中 눈치보는 트럼프 "블랙웰 빼고 나머진 中에 팔아야" 주장 [워싱턴나우+]](https://www.hankyung.com/article/202612249327i)
-- [“중동 전쟁 끝나면 원유 쏟아진다”…월가, 내년 국제유가 75달러 전망](https://www.hankyung.com/article/202612249639i)
+- [유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저](https://www.hankyung.com/article/202612251917i)
+- [트럼프 "수출통제 현대화법 서명하겠다…거부권 행사 안해" [이상은의 워싱턴나우]](https://www.hankyung.com/article/202612251888i)
+- [트럼프 "수출통제 현대화법 서명하겠다...거부권 행사 안해"[워싱턴나우+]](https://www.hankyung.com/article/202612251864i)
+- ["통장에 40만원 꽂힌다"…AI 호황에 전국민 '보너스' 쏜다](https://www.hankyung.com/article/2026122518547)
+- [美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어](https://www.hankyung.com/article/202612241526i)
+
+## 🔥 팔로업 추천 (300회 이상)
+- 4,072회 [2026-12-24] 어제 우리은행 베트남 법인의 10억대 금융사고가 공식 확인됐다.  해외 ...
+- 1,240회 [2026-12-24] 대법원 판결이 헌법재판소에 의해 뒤집혔다.  헌정 사상 처음 있는 일이야...
+- 368회 [2026-12-24] “법대로 깔끔하게 나누면 그만 아니야?”  막상 현금 9천억 원대라는 숫...
 
 ---
 *총 60개 기사 수집됨*
