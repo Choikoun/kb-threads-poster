@@ -156,13 +156,41 @@ def make_reel_module(spec, folder):
     h = h.replace("IMG = 'blog_images/shop_2026-11-06_타임모어C3'", "IMG = '" + folder.replace('\\', '/') + "'")
     h = h.replace("reel_c3_split.mp4", f"reel_{key}_split.mp4").replace("BG = '01_타임모어C3_대표이미지.jpg'", "BG = '" + spec['hero_file'] + "'")
     cta = dict(kind='cta', title='쿠팡 링크는 설명란에', head="설명란과 댓글 링크", note='직접 써본 후기 아님 · 쿠팡 파트너스 수수료',
-               say='쿠팡 링크는 설명란과 댓글에 있어요. 옵션과 가격은 페이지에서 확인하세요.')
+               say=spec['reel'].get('loop_say', '쿠팡 링크는 설명란에 있어요. 그래서 차이가 얼마였냐면,'))  # 첫 장면으로 이어지는 반복 재생
+    # 2026-12-24 영상 스킬 적용: 행동 요청은 링크 하나만, 광고 문구는 플랫폼 버튼에 가리지 않는 높이로
+    tail, n1 = re.subn(r"\n        if t > 0\.6:\n.*?댓글에 .*?\n(?=    ImageDraw)", "\n", tail, flags=re.S)
+    tail, n2 = re.subn(r"\(A\.W // 2, 1790\)", "(A.W // 2, 1330)", tail)
+    assert n1 == 1 and n2 == 1, f'릴스 틀이 바뀌었어요(댓글 안내 {n1}, 광고 문구 {n2})'
     scenes = spec['reel']['scenes'] + [cta]
     code = h + 'SCENES = [\n' + ''.join('    ' + repr(s) + ',\n' for s in scenes) + ']\n' + tail
     ast.parse(code)
     name = f'shop_reel_{key}_split_anim.py'
     open(name, 'w', encoding='utf-8').write(code)
     print('릴스 모듈', name)
+
+
+def check_reel(spec):
+    """영상 규칙 점검(권고). 첫 문장에 키워드와 숫자 차이, 제목·설명 첫머리에 키워드."""
+    kw = spec['keyword'].replace(' ', '')
+    brand = spec['keyword'].split()[0]
+    first = spec['reel']['scenes'][0]
+    hook = re.split(r'(?<=[.?!])\s', first['say'])[0]
+    warn = []
+    if len(first['say']) > 50:
+        warn.append(f'첫 장면 음성이 길어요({len(first["say"])}자, 50자 이내: 설명은 둘째 장면으로)')
+    if len(hook) > 32:
+        warn.append(f'음성 첫 문장이 길어요({len(hook)}자, 32자 이내): {hook}')
+    if brand not in hook:
+        warn.append(f'음성 첫 문장에 "{brand}" 없음')
+    if not re.search(r'\d', first.get('head', '')):
+        warn.append('첫 화면 큰 글씨(head)에 숫자 없음')
+    if not spec['yt_title'].replace(' ', '').startswith(kw):
+        warn.append(f'유튜브 제목이 키워드 "{spec["keyword"]}"로 시작하지 않음')
+    if kw not in re.split(r'[,.]\s', spec['caption']['headline'])[0].replace(' ', ''):
+        warn.append('설명 첫 구절에 키워드 없음')
+    print(f'영상 점검: 권고 {len(warn)}개')
+    for w in warn:
+        print('  -', w)
 
 
 def make_captions(spec):
@@ -184,3 +212,4 @@ if __name__ == '__main__':
     make_images(spec, folder)
     make_reel_module(spec, folder)
     make_captions(spec)
+    check_reel(spec)
