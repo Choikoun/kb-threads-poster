@@ -159,7 +159,7 @@ def make_reel_module(spec, folder):
                say=spec['reel'].get('loop_say', '쿠팡 링크는 설명란에 있어요. 그래서 차이가 얼마였냐면,'))  # 첫 장면으로 이어지는 반복 재생
     # 2026-12-24 영상 스킬 적용: 행동 요청은 링크 하나만, 광고 문구는 플랫폼 버튼에 가리지 않는 높이로
     tail, n1 = re.subn(r"\n        if t > 0\.6:\n.*?댓글에 .*?\n(?=    ImageDraw)", "\n", tail, flags=re.S)
-    tail, n2 = re.subn(r"\(A\.W // 2, 1790\)", "(A.W // 2, 1330)", tail)
+    tail, n2 = re.subn(r"\(A\.W // 2, 1790\)", "(A.W // 2, 1450)", tail)  # 자막이 h*0.68(1306~1400)이라 그 아래
     assert n1 == 1 and n2 == 1, f'릴스 틀이 바뀌었어요(댓글 안내 {n1}, 광고 문구 {n2})'
     scenes = spec['reel']['scenes'] + [cta]
     code = h + 'SCENES = [\n' + ''.join('    ' + repr(s) + ',\n' for s in scenes) + ']\n' + tail
