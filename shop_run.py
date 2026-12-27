@@ -89,6 +89,12 @@ def cap(n):
     return open(f'_cap_{key}_{n}.txt', encoding='utf-8').read()
 
 
+def yt_on_channel(title):
+    import requests, html
+    feed = requests.get('https://www.youtube.com/feeds/videos.xml?channel_id=UCoHfUNfb812NsJRxhnDt5og', timeout=20).text
+    return f'<title>{title}</title>' in html.unescape(feed)
+
+
 def s_yt():
     if st.get('yt_done'):
         return
@@ -102,7 +108,12 @@ def s_yt():
         out = sh([sys.executable, 'shop_yt_upload.py', f'{folder}/reel_{key}_split.mp4', spec['yt_title'], f'_yt_desc_{key}.txt'], check=False, timeout=900)
         if '게시된 동영상' in out:
             break
-        print('유튜브 업로드 재시도', attempt, flush=True); time.sleep(20)
+        # 2026-12-27: 확인 문구를 못 받아도 올라간 경우가 있었음(중복 게시) → 재시도 전에 채널 피드를 확인
+        time.sleep(90)
+        if yt_on_channel(spec['yt_title']):
+            out += ' 게시된 동영상'
+            break
+        print('유튜브 업로드 재시도', attempt, flush=True)
     if '게시된 동영상' not in out:
         sys.exit('유튜브 게시 확인 실패: ' + out[-400:])
     m = re.search(r'https://youtube\.com/shorts/[\w-]+', out)

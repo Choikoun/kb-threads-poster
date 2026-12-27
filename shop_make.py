@@ -136,6 +136,49 @@ def img_product(o):
 KINDS = dict(bars=img_bars, kv=img_kv, table=img_table, cards=img_cards, checklist=img_checklist, product=img_product)
 
 
+# 2026-12-27: 조회수 높은 살림 쇼츠 4편 분석 → 첫 화면부터 물건이 화면을 채움(가격표·제목 카드 없음), 항목마다 1/2 표시.
+# 촬영본이 없어 쿠팡 파트너스 상품 사진을 크게 천천히 확대해 보여준다.
+PHOTO_RENDER = '''_render_card = render
+_ph = {}
+
+
+def render(sc, i, p, t, t01, work):
+    if sc['kind'] != 'photo':
+        return _render_card(sc, i, p, t, t01, work)
+    n = len(sc['pids'])
+    k = min(n - 1, int(t01 * n))
+    pid, local = sc['pids'][k], t01 * n - k
+    if pid not in _ph:
+        _ph[pid] = Image.open(f'{IMG}/raw_{pid}.jpg').convert('RGB').resize((1080, 1080), Image.LANCZOS)
+    side_ = int(1080 / (1.0 + 0.14 * local))
+    off = (1080 - side_) // 2
+    im = Image.new('RGB', (A.W, A.H), c('#10182B'))
+    im.paste(_ph[pid].resize((1080, 1080), Image.BILINEAR, box=(off, off, off + side_, off + side_)), (0, 200))
+    d = ImageDraw.Draw(im)
+    d.text((A.W // 2, 105), sc['head'], font=load_font('extrabold', 68 if len(sc['head']) <= 14 else 56), fill=c('#FFD27A'), anchor='mm')
+    d.rounded_rectangle([40, 230, A.W - 40, 330], radius=24, fill=c('#1B2A4A'))
+    d.text((A.W // 2, 280), (f'{k + 1}/{n}  ' if n > 1 else '') + sc['labels'][k], font=load_font('extrabold', 50), fill=c('#FFFFFF'), anchor='mm')
+    d.text((A.W // 2, 1450), '광고 · 가격 정보 정리용 · 제휴 수수료를 받을 수 있음', font=load_font('bold', 32), fill=(230, 233, 242), anchor='mm')
+    return im
+
+
+'''
+
+
+def save_raw_photo(pid, q, folder):
+    import io, requests
+    import coupang_api as ca
+    out = f'{folder}/raw_{pid}.jpg'
+    if os.path.exists(out):
+        return
+    code, j = ca.search(q, limit=10)
+    for x in j.get('data', {}).get('productData', []):
+        if str(x['productId']) == str(pid):
+            Image.open(io.BytesIO(requests.get(x['productImage'], timeout=20).content)).convert('RGB').save(out, quality=95)
+            return
+    raise SystemExit(f'릴스용 상품 사진을 못 찾음: {pid} ({q})')
+
+
 def make_images(spec, folder):
     hero = spec['hero_file']
     if not os.path.exists(f'{folder}/{hero}'):
@@ -144,6 +187,10 @@ def make_images(spec, folder):
     for o in spec['images']:
         KINDS[o['kind']](o).save(f"{folder}/{o['file']}")
         print('이미지', o['file'])
+    qs = {o['pid']: o['q'] for o in spec['images'] if o['kind'] == 'product'}
+    for sc in spec['reel']['scenes']:
+        for pid in sc.get('pids', []):
+            save_raw_photo(pid, qs[pid], folder)
 
 
 def make_reel_module(spec, folder):
@@ -155,13 +202,16 @@ def make_reel_module(spec, folder):
     h = re.sub(r'""".*?"""', '"""' + doc + '"""', h, count=1, flags=re.S)
     h = h.replace("IMG = 'blog_images/shop_2026-11-06_타임모어C3'", "IMG = '" + folder.replace('\\', '/') + "'")
     h = h.replace("reel_c3_split.mp4", f"reel_{key}_split.mp4").replace("BG = '01_타임모어C3_대표이미지.jpg'", "BG = '" + spec['hero_file'] + "'")
-    cta = dict(kind='cta', title='쿠팡 링크는 설명란에', head="설명란과 댓글 링크", note='직접 써본 후기 아님 · 쿠팡 파트너스 수수료',
-               say=spec['reel'].get('loop_say', '쿠팡 링크는 설명란에 있어요. 그래서 차이가 얼마였냐면,'))  # 첫 장면으로 이어지는 반복 재생
+    # 2026-12-27: 쇼츠·릴스·틱톡 설명란 링크는 눌리지 않음 → 프로필 링크의 블로그로 안내('설명란' 금지)
+    cta = dict(kind='cta', title='전체 비교는 블로그에', head="프로필 링크 → 블로그", note='직접 써본 후기 아님 · 쿠팡 파트너스 수수료',
+               say=spec['reel'].get('loop_say', '전체 비교는 프로필 링크의 블로그에 있어요. 그래서 차이가 뭐였냐면,'))  # 첫 장면으로 이어지는 반복 재생
     # 2026-12-24 영상 스킬 적용: 행동 요청은 링크 하나만, 광고 문구는 플랫폼 버튼에 가리지 않는 높이로
     tail, n1 = re.subn(r"\n        if t > 0\.6:\n.*?댓글에 .*?\n(?=    ImageDraw)", "\n", tail, flags=re.S)
     tail, n2 = re.subn(r"\(A\.W // 2, 1790\)", "(A.W // 2, 1450)", tail)  # 자막이 h*0.68(1306~1400)이라 그 아래
     assert n1 == 1 and n2 == 1, f'릴스 틀이 바뀌었어요(댓글 안내 {n1}, 광고 문구 {n2})'
     scenes = spec['reel']['scenes'] + [cta]
+    main_at = tail.index("if __name__ == '__main__':")
+    tail = tail[:main_at] + PHOTO_RENDER + tail[main_at:]
     code = h + 'SCENES = [\n' + ''.join('    ' + repr(s) + ',\n' for s in scenes) + ']\n' + tail
     ast.parse(code)
     name = f'shop_reel_{key}_split_anim.py'
@@ -176,6 +226,10 @@ def check_reel(spec):
     first = spec['reel']['scenes'][0]
     hook = re.split(r'(?<=[.?!])\s', first['say'])[0]
     warn = []
+    if '설명란' in spec['reel'].get('loop_say', '') or any('설명란' in sc.get('say', '') for sc in spec['reel']['scenes']):
+        warn.append('영상에서 "설명란" 링크를 안내함(눌리지 않음 → 프로필 링크의 블로그)')
+    if first.get('kind') != 'photo':
+        warn.append('첫 장면이 상품 사진(kind=photo)이 아님')
     if len(first['say']) > 50:
         warn.append(f'첫 장면 음성이 길어요({len(first["say"])}자, 50자 이내: 설명은 둘째 장면으로)')
     if len(hook) > 32:
