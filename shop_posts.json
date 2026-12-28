@@ -1103,5 +1103,23 @@
    "clip": "미등록",
    "tiktok": "게시"
   }
+ },
+ {
+  "key": "hand_warmer",
+  "title": "충전식 손난로 9천원대와 2만4천원대 차이, 5200mAh면 출퇴근에 충분할까",
+  "naver": "https://blog.naver.com/sobok_biz/224533536871",
+  "date": "2026-12-28",
+  "keyword": "충전식 손난로",
+  "affiliate": "쿠팡 1곳",
+  "links": {
+   "coupang_blog": "blog_hw"
+  },
+  "reel": {
+   "ig": "게시(깃허브)",
+   "threads": "게시(깃허브)",
+   "yt": "ok",
+   "clip": "미등록",
+   "tiktok": "게시"
+  }
  }
 ]
