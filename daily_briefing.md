@@ -1,42 +1,41 @@
 # 📰 일일 브리핑
-*2026-12-28 11:03 KST*
+*2026-12-29 13:12 KST*
 
 ---
 
 ## 🔖 보험 동향
-- [하태경 보험연수원장, ‘사람 살리는 금융’ 캠페인 동참… “우리 모두가 다음 주자”](https://www.insnews.co.kr/news/articleView.html?idxno=94686)
-- [교보생명, 스테이블코인 보험금 지급 보안·내부통제 기술 검증 완료](https://www.insnews.co.kr/news/articleView.html?idxno=94685)
-- [[기고] IFRS17 도입 이후 보험사 공시이율과 상품 정책 변화](https://www.insnews.co.kr/news/articleView.html?idxno=94647)
-- [[RMI보험경영연구소의 보험이슈 톡톡] 기후재난, 사후 지원을 넘어 ‘지수형 기후보험’으로](https://www.insnews.co.kr/news/articleView.html?idxno=94646)
-- [내년 실손보험료 9.2% 인상… 자동차보험은 인하 가능성](https://www.insnews.co.kr/news/articleView.html?idxno=94623)
+- [더 낸 자동차보험료 돌려받을 수 있다… 휴면보험금도 통합 조회](https://www.insnews.co.kr/news/articleView.html?idxno=94714)
+- [DB손보, 이마트 전용 ‘올라! 펫보험’ 온라인 가입 서비스 선보여](https://www.insnews.co.kr/news/articleView.html?idxno=94711)
+- [금융보안원, AI 보안 점검 4배 확대… 에이전트 보안 강화](https://www.insnews.co.kr/news/articleView.html?idxno=94710)
+- [삼성생명 “연금계좌 세제 혜택, 미리 확인하세요”](https://www.insnews.co.kr/news/articleView.html?idxno=94709)
+- [금융보안원, AI 침해 대응체계 재편… GA·수탁사 보안 지원 강화](https://www.insnews.co.kr/news/articleView.html?idxno=94705)
 
 ## 💰 국내 경제·금융
-- [美·中 반도체 갈등에도… " SK하이닉스 주가 더 빠지기 어렵다"](https://www.hankyung.com/article/202612284840i)
-- ["현대차·기아, 하이브리드 인기에 로봇 상용화…내년부터 실적 회복 기대"](https://www.hankyung.com/article/202612284782i)
-- [국민연금 매도 폭탄 터질까 걱정했는데…증권가 '반전 전망'](https://www.hankyung.com/article/2026122848236)
-- [[오늘의 증권가 콜] 증권가, 반도체·원전 종목 눈높이 낮춰…삼성전자·한전기술 목표주가 하향](https://www.hankyung.com/article/202612284757i)
-- [[마켓라이브]12월 28일 증시](https://www.hankyung.com/article/202612284749i)
+- [AI 커닝했으면 불합격했어도 10년 시험 못 본다…공인회계사 부정행위 제재 강화 추진](https://www.mk.co.kr/news/economy/12244944)
+- [ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데](https://www.mk.co.kr/news/stock/12244943)
+- [“내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나](https://www.mk.co.kr/news/stock/12244926)
+- [중간선거 참패가 기회로…미국 공화당 장악 나선 강경 보수파](https://www.mk.co.kr/news/world/12244909)
+- [K팝 ETF 요즘 뜬다는데…내년에는 조각투자까지?](https://www.mk.co.kr/news/stock/12244903)
 
 ## 📈 주식·시장
-- [[MK시그널] DB손해보험, 밸류업 정책과 포테그라 인수 등에 주가 상승세... MK시그널 추천 후 상승률 12.89% 기록](https://www.mk.co.kr/news/stock/12243917)
-- [코스피 소폭 하락 출발…외국인·기관, 장 초반 3500억 순매도](https://www.mk.co.kr/news/stock/12243914)
-- [1000만원 넣었으면 3.7억 됐다…트럼프가 끌어올린 ETF 뭐길래](https://www.mk.co.kr/news/stock/12243822)
-- [“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰](https://www.mk.co.kr/news/stock/12243821)
-- [주가 하락 막으려 도입한 공매도 규제 ... 기업에는 이득이라고?](https://www.mk.co.kr/news/stock/12243557)
+- [ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데](https://www.mk.co.kr/news/stock/12244943)
+- [“내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나](https://www.mk.co.kr/news/stock/12244926)
+- [K팝 ETF 요즘 뜬다는데…내년에는 조각투자까지?](https://www.mk.co.kr/news/stock/12244903)
+- [[MK시그널] 금융 데이터 기업 팩셋 리서치 시스템즈, 매수신호 발생](https://www.mk.co.kr/news/stock/12244836)
+- [“삼성전자 4분기 영업익 125조원 전망”…교보증권, 목표가 50만원 유지](https://www.mk.co.kr/news/stock/12244808)
 
 ## 🌏 글로벌 경제·정세
-- ["칩 좀 달라"던 올트먼의 돌변…이제 삼성·SK가 줄 설 판 [김인엽의 AI 프런티어]](https://www.hankyung.com/article/202612284732i)
-- [트럼프 "對中 AI칩 수출통제법 서명 안 해"…거부권 대신 '무서명 발효'](https://www.hankyung.com/article/202612284718i)
-- [한국말로 "나 일본 사람"…42초 영상 공개되자 "나라 망신"](https://www.hankyung.com/article/202612284594H)
-- [[속보] 트럼프 "대중 반도체 수출통제법 발효는 허용"…거부권 안쓸듯](https://www.hankyung.com/article/2026122845357)
-- [트럼프 "대중 반도체 수출통제법 서명 않겠다…미중관계 타격"](https://www.hankyung.com/article/2026122845207)
+- [AI 커닝했으면 불합격했어도 10년 시험 못 본다…공인회계사 부정행위 제재 강화 추진](https://www.mk.co.kr/news/economy/12244944)
+- [美 쿠바 공습에 달러 강세…원화값은 1330원대 유지 ‘선방’](https://www.mk.co.kr/news/economy/12244879)
+- [[단독] 車보험료 내리려던 손보사 ‘날벼락’…수리비 인상에 2400억 추가 부담](https://www.mk.co.kr/news/economy/12244816)
+- [[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권](https://www.mk.co.kr/news/economy/12244487)
+- [AI비서 민원 폭주에 … 정부 '전화 끊을 권리' 추진](https://www.mk.co.kr/news/economy/12244446)
 
 ## 🔥 팔로업 추천 (300회 이상)
-- 1,065회 [2026-12-27] 연간 최대 600만 원, 현금으로 돌려받을 수 있는 기회.  💡 개인사업...
-- 956회 [2026-12-27] 이번 주 제일 많이 본 글이야.  어제 우리은행 베트남 법인의 10억대 ...
-- 929회 [2026-12-26] 사업 접을까 고민하는 사장님들, 이 정도면 심각한 수준이야.  ⚠️ 올 ...
-- 580회 [2026-12-26] 강남 빌딩 투자해서 수십억 벌었다는 얘기, 사실 반쪽짜리 정보야.  1....
-- 523회 [2026-12-26] [지출] 198만 원, 미처 챙기지 못한 환급금  결정적 행위: - 연금...
+- 9,791회 [2026-12-27] 연간 최대 600만 원, 현금으로 돌려받을 수 있는 기회.  💡 개인사업...
+- 963회 [2026-12-27] 이번 주 제일 많이 본 글이야.  어제 우리은행 베트남 법인의 10억대 ...
+- 389회 [2026-12-28] 3월 2일에 보험 청약, 증권은 3월 25일에 도착.  취소 마감이 언제...
+- 343회 [2026-12-28] "자산 40억 있으면 평생 놀고 먹어도 되겠지?"  건물만 덜렁 들고 은...
 
 ---
-*총 57개 기사 수집됨*
+*총 50개 기사 수집됨*
