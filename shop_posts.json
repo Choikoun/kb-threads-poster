@@ -1121,5 +1121,23 @@
    "clip": "미등록",
    "tiktok": "게시"
   }
+ },
+ {
+  "key": "window_film",
+  "title": "방풍비닐 벨크로형 8천원대와 지퍼형 1만8천원대, 환기하려면 어느 쪽일까",
+  "naver": "https://blog.naver.com/sobok_biz/224535350150",
+  "date": "2026-12-29",
+  "keyword": "방풍비닐",
+  "affiliate": "쿠팡 1곳",
+  "links": {
+   "coupang_blog": "blog_wf"
+  },
+  "reel": {
+   "ig": "게시(깃허브)",
+   "threads": "게시(깃허브)",
+   "yt": "ok",
+   "clip": "미등록",
+   "tiktok": "게시"
+  }
  }
 ]
