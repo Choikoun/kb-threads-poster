@@ -1139,5 +1139,23 @@
    "clip": "미등록",
    "tiktok": "게시"
   }
+ },
+ {
+  "key": "heat_cable",
+  "title": "동파방지열선 겹쳐 감으면 왜 위험할까, 3m 일반형 8천원대와 센서형 1만8천원대",
+  "naver": "https://blog.naver.com/sobok_biz/224536023832",
+  "date": "2026-12-30",
+  "keyword": "동파방지열선",
+  "affiliate": "쿠팡 1곳",
+  "links": {
+   "coupang_blog": "blog_hc"
+  },
+  "reel": {
+   "ig": "게시(깃허브)",
+   "threads": "게시(깃허브)",
+   "yt": "ok",
+   "clip": "미등록",
+   "tiktok": "게시"
+  }
  }
 ]
