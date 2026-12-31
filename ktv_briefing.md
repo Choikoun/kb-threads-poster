@@ -1,75 +1,47 @@
 # 🏛️ KTV 국무회의 브리핑
-*2026-12-30 23:29 KST*
+*2026-12-31 23:42 KST*
 
 ---
 
-## 하루 사이 확 수척해진 얼굴?! #산업통상부 #김정관 장관의 조선·해운 상생부터 전국 1호 엣지 AIDC, 최강 한파 속 통영 양식장 시찰까지 #명벤져스
-🔗 https://youtu.be/APoWJixykMw
+## 외교는 누가 하는 거다?! 이 대통령 대답은.. 셀카 한 장이 바꾼 외교! BTS가 섰던 발코니의 비밀부터 세계가 대한민국에 심쿵하는 이유까지! 신유진 변호사, 강준영 교수가 푼다
+🔗 https://youtu.be/TB7G3hIOTM4
 
 [자막 없음: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=APoWJixykMw! This is most likely caused by:
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=TB7G3hIOTM4! This is most likely caused by:
 
 YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two ...
+Ways to work a...
 
 ---
 
-## #2026년 이틀 남기고 총력전! '주택 공급은 국민과의 약속' #한성숙 총리의 올해 마지막 점검, 제6차 범부처 주택 신속공급 점검회의 #명벤져스
-🔗 https://youtu.be/PC13ktuqvjU
+## 이 대통령 '무슨 수를 내달라' 요청에 #송미령 장관 수를 냈다! 2027년 36개 군으로 커지는 농어촌 기본소득 감동 실화 영상으로 확인! #명벤져스
+🔗 https://youtu.be/1PPRgjiDcSY
 
 [자막 없음: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=PC13ktuqvjU! This is most likely caused by:
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=1PPRgjiDcSY! This is most likely caused by:
 
 YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two ...
+Ways to work a...
 
 ---
 
-## 지방에서 여는 대한민국의 내일! 국토 균형 발전에 '총집중' #국무회의 #국토균형발전 #지방시대 #KTV
-🔗 https://youtu.be/OuheMGk4idk
+## (26.12.31.) 제58차 대통령 주재 수석보좌관회의 모두발언
+🔗 https://youtu.be/F_vpJ_j_tgE
 
 [자막 없음: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=OuheMGk4idk! This is most likely caused by:
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=F_vpJ_j_tgE! This is most likely caused by:
 
 YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
 - You have done too many requests and your IP has been blocked by YouTube
 - You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
 
-There are two ...
-
----
-
-## (26.12.30.) 인사 관련 김성완 대변인 브리핑
-🔗 https://youtu.be/_o9pU0OLrNw
-
-[자막 없음: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=_o9pU0OLrNw! This is most likely caused by:
-
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many requests and your IP has been blocked by YouTube
-- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-
-There are two ...
-
----
-
-## (26.12.30.) 제6차 주택공급 관련 국토교통부 브리핑
-🔗 https://youtu.be/bj1bNPmYGXo
-
-[자막 없음: 
-Could not retrieve a transcript for the video https://www.youtube.com/watch?v=bj1bNPmYGXo! This is most likely caused by:
-
-YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
-- You have done too many requests and your IP has been blocked by YouTube
-- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
-
-There are two ...
+Ways to work a...
 
 ---
 
