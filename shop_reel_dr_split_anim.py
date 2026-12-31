@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""삼성 건조기 가격 릴스 분할비교형(2026-12-08): shop_make.py 가 spec.json 으로 생성.
+"""2027다이어리 릴스 분할비교형(2026-12-31): shop_make.py 가 spec.json 으로 생성.
 SHOP_VOICE / SHOP_OUT / SHOP_PREVIEW"""
 import os, sys
 sys.stdout.reconfigure(encoding='utf-8')
@@ -7,13 +7,14 @@ os.environ.setdefault('SHOP_TEMPO', '1.5')   # 장면 3초 안팎(참고 영상 
 import shop_anim as A
 from shop_anim import *
 
-IMG = 'blog_images/shop_2026-12-08_삼성건조기DV21DG8600BV'
+IMG = 'blog_images/shop_2026-12-31_2027다이어리'
 OUT = os.environ.get('SHOP_OUT') or f'{IMG}/reel_dr_split.mp4'
-BG = '01_DV21DG8600BV_대표이미지.jpg'
+BG = '01_다이어리_대표이미지.jpg'
 SCENES = [
-    {'kind': 'split', 'title': '삼성 건조기 DV20CB8600BW', 'head': '쿠팡이 208,310원 낮아요', 'note': '삼성닷컴·쿠팡 · 2026-12-08 조회', 'L': {'name': '쿠팡 표기', 'price': '1,050,690원', 'sub': '모델명 일치', 'win': True}, 'R': {'name': '공식몰 혜택가', 'price': '1,259,000원', 'sub': '쿠폰 전 가격', 'bad': True}, 'say': '삼성 건조기 디브이이십씨비팔육공공비더블유는 쿠팡 표기가 공식몰 혜택가보다 이십만 팔천삼백십 원 낮았어요.'},
-    {'kind': 'big', 'title': 'DV21DG8600BV 공식몰', 'head': '1,269,000원', 'note': '최대혜택가 1,180,170원', 'lines': ['기준가 1,699,000원', '에너지 등급 3등급으로 변경', '배송 12월 9일부터'], 'say': '디브이이십일디지팔육공공비브이는 공식몰에서 쿠폰 적용 예상가가 백이십육만 구천 원이었고 삼성카드 할인까지 더하면 백십팔만백칠십 원이었어요.'},
-    {'kind': 'cta', 'title': '쿠팡 링크는 설명란에', 'head': '설명란과 댓글 링크', 'note': '직접 써본 후기 아님 · 쿠팡 파트너스 수수료', 'say': '쿠팡 링크는 설명란과 댓글에 있어요. 옵션과 가격은 페이지에서 확인하세요.'},
+    {'kind': 'photo', 'head': '8,640원 vs 9,800원', 'pids': [9659725778, 8355931139], 'labels': ['날짜형 8,640원', '만년형 9,800원'], 'say': '2027다이어리, 작년에 빈칸 많았나요? 그럼 고르는 법이 달라요.'},
+    {'kind': 'split', 'title': '2027 다이어리', 'head': '안 쓴 주는 어떻게 될까', 'note': '쿠팡 · 2026-12-31 조회', 'L': {'name': '날짜형', 'price': '8,640원', 'sub': '빈칸으로 남아요', 'win': True}, 'R': {'name': '만년형', 'price': '9,800원', 'sub': '이어서 쓰면 돼요', 'bad': False}, 'say': '날짜형은 안 쓴 주가 빈칸으로 남고, 만년형은 날짜를 적어서 이어 쓰면 돼요.'},
+    {'kind': 'big', 'title': '고르는 기준', 'head': '작년을 떠올려 보세요', 'note': '', 'lines': ['매주 썼다 → 날짜형', '몇 주 비었다 → 만년형', '가름끈 유무도 확인'], 'say': '거의 매주 썼다면 날짜형, 몇 주씩 비었다면 만년형이 맞아요. 날짜형 구매자 후기에는 가름끈이 없어 아쉽다는 말도 있었어요.'},
+    {'kind': 'cta', 'title': '전체 비교는 블로그에', 'head': '프로필 링크 → 블로그', 'note': '직접 써본 후기 아님 · 쿠팡 파트너스 수수료', 'say': '전체 비교는 프로필 링크의 블로그에 있어요. 결제 전에 하나만 더,'},
 ]
 _bg = {}
 
@@ -63,11 +64,12 @@ def render(sc, i, p, t, t01, work):
                 d.text((A.W // 2, 800 + n * 120), line, font=load_font('extrabold', 58), fill=tuple(int(v * ee + 25 * (1 - ee)) for v in c('#FFFFFF')), anchor='mm')
     else:
         A.bookmark(im, max(0.0, (t - 0.2) / 0.8), t)
-        if t > 0.6:
-            A.panel(im, [90, 1110, A.W - 90, 1230], alpha=225)
-            ImageDraw.Draw(im).text((A.W // 2, 1170), '댓글에 \'비교\' 남기기', font=load_font('bold', 44), fill=(255, 255, 255), anchor='mm')
-    ImageDraw.Draw(im).text((A.W // 2, 1790), '광고 · 가격 정보 정리용 · 제휴 수수료를 받을 수 있음', font=load_font('bold', 32), fill=(230, 233, 242), anchor='mm')
+    ImageDraw.Draw(im).text((A.W // 2, 1450), '광고 · 가격 정보 정리용 · 제휴 수수료를 받을 수 있음', font=load_font('bold', 32), fill=(230, 233, 242), anchor='mm')
     return im
+
+
+import shop_reel_v2
+render = shop_reel_v2.make(IMG, SCENES)
 
 
 if __name__ == '__main__':
