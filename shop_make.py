@@ -136,33 +136,31 @@ def img_product(o):
 KINDS = dict(bars=img_bars, kv=img_kv, table=img_table, cards=img_cards, checklist=img_checklist, product=img_product)
 
 
-# 2026-12-27: 조회수 높은 살림 쇼츠 4편 분석 → 첫 화면부터 물건이 화면을 채움(가격표·제목 카드 없음), 항목마다 1/2 표시.
-# 촬영본이 없어 쿠팡 파트너스 상품 사진을 크게 천천히 확대해 보여준다.
-PHOTO_RENDER = '''_render_card = render
-_ph = {}
+# 2026-12-30: 화면은 shop_reel_v2.py(배경 영상 + 큰 상품 사진 + 숫자 막대). 배경 영상은 Pexels 무료 영상(사용자 승인 12-30).
+V2_RENDER = 'import shop_reel_v2\nrender = shop_reel_v2.make(IMG, SCENES)\n\n\n'
 
 
-def render(sc, i, p, t, t01, work):
-    if sc['kind'] != 'photo':
-        return _render_card(sc, i, p, t, t01, work)
-    n = len(sc['pids'])
-    k = min(n - 1, int(t01 * n))
-    pid, local = sc['pids'][k], t01 * n - k
-    if pid not in _ph:
-        _ph[pid] = Image.open(f'{IMG}/raw_{pid}.jpg').convert('RGB').resize((1080, 1080), Image.LANCZOS)
-    side_ = int(1080 / (1.0 + 0.14 * local))
-    off = (1080 - side_) // 2
-    im = Image.new('RGB', (A.W, A.H), c('#10182B'))
-    im.paste(_ph[pid].resize((1080, 1080), Image.BILINEAR, box=(off, off, off + side_, off + side_)), (0, 200))
-    d = ImageDraw.Draw(im)
-    d.text((A.W // 2, 105), sc['head'], font=load_font('extrabold', 68 if len(sc['head']) <= 14 else 56), fill=c('#FFD27A'), anchor='mm')
-    d.rounded_rectangle([40, 230, A.W - 40, 330], radius=24, fill=c('#1B2A4A'))
-    d.text((A.W // 2, 280), (f'{k + 1}/{n}  ' if n > 1 else '') + sc['labels'][k], font=load_font('extrabold', 50), fill=c('#FFFFFF'), anchor='mm')
-    d.text((A.W // 2, 1450), '광고 · 가격 정보 정리용 · 제휴 수수료를 받을 수 있음', font=load_font('bold', 32), fill=(230, 233, 242), anchor='mm')
-    return im
-
-
-'''
+def save_broll(query, folder):
+    """Pexels 세로 영상 1개를 3초·720x1280·무음으로 줄여 <폴더>/broll.mp4 로 저장"""
+    import requests, tempfile, subprocess
+    out = f'{folder}/broll.mp4'
+    if os.path.exists(out):
+        return
+    from stock_card_poster import PEXELS_KEY
+    r = requests.get('https://api.pexels.com/videos/search', headers={'Authorization': PEXELS_KEY},
+                     params={'query': query, 'per_page': 10, 'orientation': 'portrait'}, timeout=20)
+    r.raise_for_status()
+    for v in r.json().get('videos', []):
+        files = sorted((f for f in v['video_files'] if f.get('file_type') == 'video/mp4' and (f.get('width') or 0) >= 720), key=lambda f: f['width'])
+        if v.get('duration', 0) >= 3 and files:
+            with tempfile.TemporaryDirectory() as tmp:
+                raw = os.path.join(tmp, 'raw.mp4')
+                open(raw, 'wb').write(requests.get(files[0]['link'], timeout=120).content)
+                subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-t', '3', '-i', raw, '-an', '-vf',
+                                'scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30', '-c:v', 'libx264', '-crf', '28', out], check=True)
+                print('배경 영상', v['url'], f"원본 {os.path.getsize(raw)//1024}KB → {os.path.getsize(out)//1024}KB")
+            return
+    print('경고: 배경 영상 없음(남색 배경으로 만듭니다):', query)
 
 
 def save_raw_photo(pid, q, folder):
@@ -191,6 +189,7 @@ def make_images(spec, folder):
     for sc in spec['reel']['scenes']:
         for pid in sc.get('pids', []):
             save_raw_photo(pid, qs[pid], folder)
+    save_broll(spec['broll_query'], folder)
 
 
 def make_reel_module(spec, folder):
@@ -211,7 +210,7 @@ def make_reel_module(spec, folder):
     assert n1 == 1 and n2 == 1, f'릴스 틀이 바뀌었어요(댓글 안내 {n1}, 광고 문구 {n2})'
     scenes = spec['reel']['scenes'] + [cta]
     main_at = tail.index("if __name__ == '__main__':")
-    tail = tail[:main_at] + PHOTO_RENDER + tail[main_at:]
+    tail = tail[:main_at] + V2_RENDER + tail[main_at:]
     code = h + 'SCENES = [\n' + ''.join('    ' + repr(s) + ',\n' for s in scenes) + ']\n' + tail
     ast.parse(code)
     name = f'shop_reel_{key}_split_anim.py'
@@ -228,6 +227,12 @@ def check_reel(spec):
     warn = []
     if '설명란' in spec['reel'].get('loop_say', '') or any('설명란' in sc.get('say', '') for sc in spec['reel']['scenes']):
         warn.append('영상에서 "설명란" 링크를 안내함(눌리지 않음 → 프로필 링크의 블로그)')
+    if sum(len(sc.get('say', '')) for sc in spec['reel']['scenes']) < 110:
+        warn.append('대사가 짧음(조회수 상위 영상은 28~38초) → 장면 음성 합계 110~150자')
+    if re.search(r'[A-Z]{2,}[-]?\d{2,}', spec['yt_title']):
+        warn.append('영상 제목에 모델번호가 있음(상위 영상은 생활 품목 이름) → 빼기')
+    if not re.search(r'차이|왜|vs|\?|면 ', spec['yt_title']):
+        warn.append('영상 제목에 "N원 차이 / 왜 / A vs B / ~면" 형태가 없음')
     if first.get('kind') != 'photo':
         warn.append('첫 장면이 상품 사진(kind=photo)이 아님')
     if len(first['say']) > 50:

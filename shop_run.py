@@ -37,7 +37,7 @@ def chrome_up():
 
 
 def git_push(msg):
-    sh('git add -A ' + ' '.join([f'"{folder}"', f'shop_reel_{key}_split_anim.py'] + [f'_cap_{key}_{s}.txt' for s in ('ig', 'tt', 'th', 'th_reply')] + ['shop_posts.json', '.github/workflows/shop_scheduled_posts.yml']), check=False)
+    sh('git add -A ' + ' '.join([f'"{folder}"', f'shop_reel_{key}_split_anim.py', 'shop_reel_v2.py'] + [f'_cap_{key}_{s}.txt' for s in ('ig', 'tt', 'th', 'th_reply')] + ['shop_posts.json', '.github/workflows/shop_scheduled_posts.yml']), check=False)
     sh(['git', 'commit', '-q', '-m', msg + '\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>'], check=False)
     sh('git pull --rebase --autostash -q', check=False)
     sh('git push -q')
