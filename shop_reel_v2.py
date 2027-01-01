@@ -77,16 +77,16 @@ def make(folder, scenes):
             for k, src in enumerate(photos[:2]):
                 lab, price = split_label[k]
                 if intro:   # 배경 장면이 보이도록 사진은 아래에 나란히
-                    x = 50 + k * 500
+                    x = 300 if n == 1 else 50 + k * 500
                     card(im, src, (x, 760, x + 480, 1180), 1.0 + 0.05 * t)
                     d = ImageDraw.Draw(im)
                     tag(d, x + 16, 1140, price or lab, COL[k], 52)
                 else:
                     y = 260 + k * 490
-                    card(im, src, (60, y, 1020, y + 460), 1.0 + 0.03 * (t - 1.6))
+                    card(im, src, (60, y, 1020, y + (900 if n == 1 else 460)), 1.0 + 0.03 * (t - 1.6))
                     d = ImageDraw.Draw(im)
                     tag(d, 80, y + 20, lab, INK, 46)
-                    tag(d, 640, y + 350, price, COL[k], 60)
+                    tag(d, 640, y + (790 if n == 1 else 350), price, COL[k], 60)
         elif kind == 'split':
             k = 1 if (t01 >= 0.5 and n > 1) else 0
             side = sc['R'] if k else sc['L']
@@ -120,7 +120,8 @@ def make(folder, scenes):
                     text(d, (x, 1170), lab, 56, CARD, 300)
             else:
                 for k, src in enumerate(photos[:2]):
-                    card(im, src, (60 + k * 490, 250, 530 + k * 490, 720), 1.0 + 0.05 * t01)
+                    x = 305 if n == 1 else 60 + k * 490
+                    card(im, src, (x, 250, x + 470, 720), 1.0 + 0.05 * t01)
                 d = ImageDraw.Draw(im)
                 for k, line in enumerate(sc.get('lines', [])[:3]):
                     e = ease(t / 0.4 - k * 0.8)
@@ -133,10 +134,11 @@ def make(folder, scenes):
             d = ImageDraw.Draw(im)
             text(d, (540, 200), sc['title'], 80, YEL)
             for k, src in enumerate(photos[:2]):
-                card(im, src, (60 + k * 490, 330, 530 + k * 490, 800), 1.0 + 0.05 * t01)
+                x = 305 if n == 1 else 60 + k * 490
+                card(im, src, (x, 330, x + 470, 800), 1.0 + 0.05 * t01)
             d = ImageDraw.Draw(im)
             for k in range(min(2, n)):
-                tag(d, 120 + k * 500, 720, split_label[k][1] or split_label[k][0], COL[k], 54)
+                tag(d, 390 if n == 1 else 120 + k * 500, 720, split_label[k][1] or split_label[k][0], COL[k], 54)
             bob = int(14 * math.sin(t * 6))
             d.rounded_rectangle([90, 900 + bob, 990, 1090 + bob], 95, fill=YEL)
             text(d, (540, 995 + bob), sc['head'], 72, INK, 840)
