@@ -1175,5 +1175,23 @@
    "clip": "미등록",
    "tiktok": "게시"
   }
+ },
+ {
+  "key": "crampon",
+  "title": "다이소 아이젠 3,000원, 내 신발에 맞을까? 9,900원 사이즈형과 다른 점",
+  "naver": "https://blog.naver.com/sobok_biz/224539563532",
+  "date": "2027-01-01",
+  "keyword": "다이소 아이젠",
+  "affiliate": "쿠팡 1곳",
+  "links": {
+   "coupang_blog": "blog_az"
+  },
+  "reel": {
+   "ig": "게시(깃허브)",
+   "threads": "게시(깃허브)",
+   "yt": "ok",
+   "clip": "미등록",
+   "tiktok": "게시"
+  }
  }
 ]
