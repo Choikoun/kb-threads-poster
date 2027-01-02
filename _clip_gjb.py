@@ -7,7 +7,7 @@ for _ in range(5):
         runs = json.loads(sh('gh','run','list','--workflow=blog_reel_now.yml','-L','1','--json','databaseId,createdAt')); break
     except Exception:
         time.sleep(10)
-rid = str(runs[0]['databaseId']); print('run', rid)
+rid = '44652750059'; print('run', rid)
 while True:
     try:
         r = json.loads(sh('gh','run','view',rid,'--json','status,conclusion'))
