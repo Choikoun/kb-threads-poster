@@ -1193,5 +1193,23 @@
    "clip": "미등록",
    "tiktok": "게시"
   }
+ },
+ {
+  "key": "plunger",
+  "title": "다이소 뚫어뻥, 뭘 사야 뚫릴까? 압축기 5,000원과 관통기 3,000원을 고르는 기준",
+  "naver": "https://blog.naver.com/sobok_biz/224540303652",
+  "date": "2027-01-02",
+  "keyword": "다이소 뚫어뻥",
+  "affiliate": "쿠팡 1곳",
+  "links": {
+   "coupang_blog": "blog_tp"
+  },
+  "reel": {
+   "ig": "게시(깃허브)",
+   "threads": "게시(깃허브)",
+   "yt": "ok",
+   "clip": "미등록",
+   "tiktok": "게시"
+  }
  }
 ]
